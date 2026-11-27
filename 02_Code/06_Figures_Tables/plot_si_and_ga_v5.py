@@ -802,44 +802,44 @@ def plot_figS4():
     # Main vertical backbone boxes (left-center column: x = 0.08 .. 0.53)
     MX, MW = 0.085, 0.450
     _box(MX, 0.855, MW, 0.105,
-         f"Records identified & deduplicated (n = {n_ident:,})",
+         f"Records identified & deduplicated ($\\mathit{{n}}$ = {n_ident:,})",
          "WoS, Scopus, OpenAlex, Crossref & regional repositories (through Nov 2026)",
          fc="#EFF6FF", ec="#1E3A8A", tc_title="#1E3A8A")
     _arrow(MX + MW / 2.0, 0.855, MX + MW / 2.0, 0.795)
 
     _box(MX, 0.685, MW, 0.110,
-         f"Full-text articles sought & assessed (n = {n_screen:,})",
+         f"Full-text articles sought & assessed ($\\mathit{{n}}$ = {n_screen:,})",
          "Multilingual title/abstract screening for salt-affected soil field trials",
          fc="#F0F9FF", ec="#0072B2", tc_title="#0072B2")
     _arrow(MX + MW / 2.0, 0.685, MX + MW / 2.0, 0.630)
 
     _box(MX, 0.535, MW, 0.095,
-         f"Open-field studies with harvest yield (n = {n_yield:,})",
+         f"Open-field studies with harvest yield ($\\mathit{{n}}$ = {n_yield:,})",
          "Structured full-text arm, dose, soil EC/pH & variance extraction",
          fc="#F0FDFA", ec="#0F766E", tc_title="#0F766E")
     _arrow(MX + MW / 2.0, 0.535, MX + MW / 2.0, 0.495)
 
     _box(MX, 0.405, MW, 0.090,
-         f"Valid treatment–control yield contrasts (n = {n_ctrl:,})",
+         f"Valid treatment–control yield contrasts ($\\mathit{{n}}$ = {n_ctrl:,})",
          "Paired unamended salt-affected field control arm present",
          fc="#F0FDFA", ec="#0F766E", tc_title="#0F766E")
     _arrow(MX + MW / 2.0, 0.405, MX + MW / 2.0, 0.365)
 
     _box(MX, 0.270, MW, 0.095,
-         f"Clean field cohort: k = {n_clean:,} studies ({p_clean:,} pairs)",
-         f"+24 audited supplemental field studies; strict obs-SD k = {sd_clean} studies",
+         f"Clean field cohort: $\\mathit{{k}}$ = {n_clean:,} studies ({p_clean:,} pairs)",
+         f"+24 audited supplemental field studies; strict obs-SD $\\mathit{{k}}$ = {sd_clean} studies",
          fc="#ECFDF5", ec="#0F766E", tc_title="#0F766E", lw=0.95)
     _arrow(MX + MW / 2.0, 0.270, MX + MW / 2.0, 0.230)
 
     _box(MX, 0.135, MW, 0.095,
-         f"Verified core amendments: k = {n_core:,} studies ({p_core:,} pairs)",
-         f"Strict arm-level net-material logic (0% PDF fallback); obs-SD k = {sd_core}",
+         f"Verified core amendments: $\\mathit{{k}}$ = {n_core:,} studies ({p_core:,} pairs)",
+         f"Strict arm-level net-material logic (0% PDF fallback); obs-SD $\\mathit{{k}}$ = {sd_core}",
          fc="#ECFDF5", ec="#0F766E", tc_title="#0F766E", lw=0.95)
     _arrow(MX + MW / 2.0, 0.135, MX + MW / 2.0, 0.095)
 
     _box(MX, 0.015, MW, 0.080,
-         f"3-cereal LP core cohort: k = {n_c3:,} studies ({p_c3:,} pairs)",
-         f"Wheat, rice & maize feeding spatial CHE-EB/LP model; obs-SD k = {sd_c3}",
+         f"3-cereal LP core cohort: $\\mathit{{k}}$ = {n_c3:,} studies ({p_c3:,} pairs)",
+         f"Wheat, rice & maize feeding spatial CHE-EB/LP model; obs-SD $\\mathit{{k}}$ = {sd_c3}",
          fc="#0F766E", ec="#0F766E", tc_title="white", lw=1.0)
     # Fix white/light subtitle inside dark bottom box by re-adding light cream subtitle directly
     ax.texts[-1].set_color("#CCFBF1")
@@ -847,20 +847,20 @@ def plot_figS4():
     # Right exclusion branch boxes (x = 0.595 .. 0.975)
     EX, EW = 0.595, 0.380
     _box(EX, 0.700, EW, 0.085,
-         f"Excluded at title/abstract: n = {n_excl_ta:,}",
+         f"Excluded at title/abstract: $\\mathit{{n}}$ = {n_excl_ta:,}",
          "Reviews, non-crop studies, pot/lab assays & non-saline soils",
          fc="#FFF7ED", ec="#C84B0F", tc_title="#9A3412")
     _arrow(MX + MW, 0.742, EX, 0.742, col="#C84B0F")
 
     _box(EX, 0.540, EW, 0.085,
-         f"Excluded at full-text screen: n = {n_excl_noy:,}",
+         f"Excluded at full-text screen: $\\mathit{{n}}$ = {n_excl_noy:,}",
          "Greenhouse/pot experiments, non-yield endpoints & unusable stats",
          fc="#FFF7ED", ec="#C84B0F", tc_title="#9A3412")
     _arrow(MX + MW, 0.582, EX, 0.582, col="#C84B0F")
 
     _box(EX, 0.408, EW, 0.082,
-         f"Excluded (no unamended control): n = {n_excl_noctl:,}",
-         "Yield data without paired zero-amendment salt-affected CK",
+         f"Excluded (no unamended control): $\\mathit{{n}}$ = {n_excl_noctl:,}",
+         "Yield data without paired zero-amendment salt-affected control",
          fc="#FFF7ED", ec="#C84B0F", tc_title="#9A3412")
     _arrow(MX + MW, 0.449, EX, 0.449, col="#C84B0F")
 
@@ -882,13 +882,13 @@ def plot_figS4():
     _arrow(MX + MW, 0.317, EX, 0.317, col="#B91C1C")
 
     _box(EX, 0.140, EW, 0.085,
-         f"Non-core / confounded arms: k = {n_excl_noncore:,}",
+         f"Non-core / confounded arms: $\\mathit{{k}}$ = {n_excl_noncore:,}",
          "Acids, microbes, pressmud/green manure, NPK-unbalanced & multi-agent",
          fc="#FEF2F2", ec="#B91C1C", tc_title="#991B1B")
     _arrow(MX + MW, 0.182, EX, 0.182, col="#B91C1C")
 
     _box(EX, 0.018, EW, 0.075,
-         f"Non-target crop species: k = {n_excl_nonc3:,}",
+         f"Non-target crop species: $\\mathit{{k}}$ = {n_excl_nonc3:,}",
          "Forages, cotton, oilseeds & vegetables excluded from LP",
          fc="#FEF2F2", ec="#B91C1C", tc_title="#991B1B")
     _arrow(MX + MW, 0.055, EX, 0.055, col="#B91C1C")
@@ -1665,6 +1665,14 @@ def plot_graphical_abstract():
         # 220 x 100 mm -> 600 DPI = 5197 x 2362 px; 300 DPI = 2598 x 1181 px
         subprocess.run([rsvg, "-w", "5197", "-h", "2362", "-o", str(png_path), str(svg_path)], check=True)
         subprocess.run([rsvg, "-f", "pdf", "-o", str(pdf_path), str(svg_path)], check=True)
+        gs_bin = shutil.which("gs")
+        if gs_bin:
+            pdf_vec_tmp = OUT / f"_{stem}_vec.pdf"
+            subprocess.run([
+                gs_bin, "-q", "-dNOPAUSE", "-dBATCH", "-sDEVICE=pdfwrite",
+                "-dNoOutputFonts", f"-sOutputFile={pdf_vec_tmp}", str(pdf_path),
+            ], check=True)
+            pdf_vec_tmp.replace(pdf_path)
         tif_png_tmp = OUT / f"_{stem}_300tmp.png"
         subprocess.run([rsvg, "-w", "2598", "-h", "1181", "-o", str(tif_png_tmp), str(svg_path)], check=True)
         im600 = Image.open(png_path)
