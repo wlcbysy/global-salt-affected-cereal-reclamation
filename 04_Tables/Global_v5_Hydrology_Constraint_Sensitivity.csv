@@ -1,0 +1,7 @@
+﻿spec_id,description,E0_area_Mha,E_WD_area_Mha,irrig_hydro_gap_Mha,shapley_water_Mha,shapley_drainage_Mha,shapley_water_area_pct,shapley_drainage_area_pct,shapley_water_grain_pct,shapley_water_npv_pct,E0_farmer_npv_BUSD,E_WD_farmer_npv_BUSD
+Base_cap,"Base (w=0.88-0.48*ws [0.28,0.88]; d=1-0.60*pd)",2.3928,4.1933,1.8005,1.6484,0.1521,91.5,8.5,92.3,92.8,2.8372,4.9062
+Mild_water,"Milder water cap (w=0.95-0.24*ws [0.55,0.95])",3.3603,4.3092,0.9489,0.7708,0.1781,81.2,18.8,83.0,83.6,3.9986,5.066
+Strict_water,"Stricter water cap (w=0.80-0.56*ws [0.15,0.80])",1.8346,4.1294,2.2948,2.1589,0.1359,94.1,5.9,94.6,95.0,2.1655,4.8094
+Strict_drain,"Stricter drainage penalty (d=1-0.90*pd [0.10,1.00])",2.3243,4.1754,1.8511,1.6304,0.2207,88.1,11.9,89.1,89.8,2.7685,4.8892
+Mild_water_Strict_drain,Milder water + stricter drainage (d=1-0.90*pd),3.255,4.2869,1.0319,0.7683,0.2636,74.5,25.5,76.5,77.5,3.8995,5.048
+Mild_water_2x_DrainExposure,Milder water + 2x poor-drainage exposure (d=0.80),3.1737,4.2503,1.0766,0.7539,0.3227,70.0,30.0,72.4,73.1,3.8326,5.0328

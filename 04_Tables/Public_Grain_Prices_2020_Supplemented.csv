@@ -1,0 +1,322 @@
+﻿fao_area_code,m49,country,crop,year,producer_price_usd_per_t,flag,source_item,producer_price_lcu_per_t,lcu_flag,producer_price_slc_per_t,slc_flag,price_source,price_tier
+3,008,Albania,maize,2020,283.2,A,Maize (corn),30773.8,A,30773.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+3,008,Albania,wheat,2020,294.6,A,Wheat,32012.4,A,32012.4,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+4,012,Algeria,wheat,2020,355.0,A,Wheat,45000.0,A,45000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+8,028,Antigua and Barbuda,maize,2020,1738.9,A,Maize (corn),4695.0,A,4695.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+1,051,Armenia,wheat,2020,265.6,A,Wheat,129859.0,A,129859.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+10,036,Australia,maize,2020,329.8,A,Maize (corn),479.2,A,479.2,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+10,036,Australia,rice,2020,529.4,A,Rice,769.2,A,769.2,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+10,036,Australia,wheat,2020,235.2,A,Wheat,341.7,A,341.7,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+11,040,Austria,maize,2020,149.6,A,Maize (corn),131.0,A,131.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+11,040,Austria,wheat,2020,170.2,A,Wheat,149.0,A,149.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+52,031,Azerbaijan,maize,2020,235.3,A,Maize (corn),400.0,A,400.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+52,031,Azerbaijan,rice,2020,1564.7,A,Rice,2660.0,A,2660.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+52,031,Azerbaijan,wheat,2020,158.8,A,Wheat,270.0,A,270.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+16,050,Bangladesh,maize,2020,215.1,A,Maize (corn),18260.0,A,18260.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+16,050,Bangladesh,rice,2020,215.5,A,Rice,18290.0,A,18290.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+16,050,Bangladesh,wheat,2020,300.2,A,Wheat,25480.0,A,25480.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+57,112,Belarus,maize,2020,293.9,A,Maize (corn),717.1,A,717.1,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+57,112,Belarus,wheat,2020,148.7,A,Wheat,362.7,A,362.7,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+255,056,Belgium,wheat,2020,199.3,A,Wheat,174.5,A,174.5,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+23,084,Belize,maize,2020,308.6,A,Maize (corn),617.3,A,617.3,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+23,084,Belize,rice,2020,440.9,A,Rice,881.8,A,881.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+53,204,Benin,maize,2020,289.4,A,Maize (corn),166221.5,A,166221.5,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+53,204,Benin,rice,2020,656.4,A,Rice,376992.6,A,376992.6,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+18,064,Bhutan,rice,2020,1356.3,A,Rice,100500.3,A,100500.3,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+80,070,Bosnia and Herzegovina,maize,2020,174.5,A,Maize (corn),299.7,A,299.7,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+80,070,Bosnia and Herzegovina,wheat,2020,176.4,A,Wheat,302.8,A,302.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+21,076,Brazil,maize,2020,135.1,A,Maize (corn),696.4,A,696.4,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+21,076,Brazil,rice,2020,203.4,A,Rice,1048.8,A,1048.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+21,076,Brazil,wheat,2020,207.1,A,Wheat,1067.7,A,1067.7,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+26,096,Brunei Darussalam,maize,2020,2068.7,A,Maize (corn),2854.2,A,2854.2,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+26,096,Brunei Darussalam,rice,2020,906.0,A,Rice,1250.0,A,1250.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+27,100,Bulgaria,maize,2020,176.1,A,Maize (corn),302.2,A,302.2,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+27,100,Bulgaria,rice,2020,396.7,A,Rice,680.9,A,680.9,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+27,100,Bulgaria,wheat,2020,191.0,A,Wheat,327.8,A,327.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+233,854,Burkina Faso,maize,2020,215.4,A,Maize (corn),124000.0,A,124000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+35,132,Cabo Verde,maize,2020,728.8,A,Maize (corn),70540.0,A,70540.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+33,124,Canada,maize,2020,158.6,A,Maize (corn),212.7,A,212.7,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+33,124,Canada,wheat,2020,181.9,A,Wheat,243.9,A,243.9,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+39,148,Chad,maize,2020,356.9,A,Maize (corn),205440.3,A,205440.3,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+39,148,Chad,rice,2020,1008.4,A,Rice,580445.5,A,580445.5,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+39,148,Chad,wheat,2020,588.4,A,Wheat,338666.7,A,338666.7,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+40,152,Chile,maize,2020,204.1,A,Maize (corn),161822.8,A,161822.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+40,152,Chile,rice,2020,293.7,A,Rice,232789.1,A,232789.1,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+40,152,Chile,wheat,2020,247.2,A,Wheat,195947.0,A,195947.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+41,156,"China, mainland",maize,2020,419.4,A,Maize (corn),2894.0,A,2894.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+41,156,"China, mainland",rice,2020,413.6,A,Rice,2854.0,A,2854.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+41,156,"China, mainland",wheat,2020,365.5,A,Wheat,2522.5,A,2522.5,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+44,170,Colombia,maize,2020,365.0,A,Maize (corn),1348083.3,A,1348083.3,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+44,170,Colombia,rice,2020,839.9,A,Rice,3101833.3,A,3101833.3,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+44,170,Colombia,wheat,2020,517.6,A,Wheat,1911583.3,A,1911583.3,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+48,188,Costa Rica,maize,2020,392.1,A,Maize (corn),229352.6,A,229352.6,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+48,188,Costa Rica,rice,2020,521.2,A,Rice,304831.8,A,304831.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+98,191,Croatia,maize,2020,146.3,A,Maize (corn),967.6,A,128.4,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+98,191,Croatia,wheat,2020,158.8,A,Wheat,1050.6,A,139.4,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+50,196,Cyprus,wheat,2020,249.1,A,Wheat,218.1,A,218.1,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+167,203,Czechia,maize,2020,168.2,A,Maize (corn),3904.0,A,3904.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+167,203,Czechia,wheat,2020,176.6,A,Wheat,4100.0,A,4100.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+54,208,Denmark,wheat,2020,189.5,A,Wheat,1240.0,A,1240.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+56,214,Dominican Republic,maize,2020,364.6,A,Maize (corn),20611.0,A,20611.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+56,214,Dominican Republic,rice,2020,375.5,A,Rice,21227.7,A,21227.7,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+58,218,Ecuador,maize,2020,333.4,A,Maize (corn),333.4,A,333.4,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+58,218,Ecuador,rice,2020,359.4,A,Rice,359.4,A,359.4,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+58,218,Ecuador,wheat,2020,436.5,A,Wheat,436.5,A,436.5,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+59,818,Egypt,maize,2020,353.5,A,Maize (corn),5571.4,A,5571.4,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+59,818,Egypt,wheat,2020,381.2,A,Wheat,6006.7,A,6006.7,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+60,222,El Salvador,maize,2020,294.3,A,Maize (corn),294.3,A,294.3,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+60,222,El Salvador,rice,2020,376.8,A,Rice,376.8,A,376.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+63,233,Estonia,wheat,2020,181.8,A,Wheat,159.2,A,159.2,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+66,242,Fiji,maize,2020,737.7,A,Maize (corn),1600.0,A,1600.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+66,242,Fiji,rice,2020,461.1,A,Rice,1000.0,A,1000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+67,246,Finland,wheat,2020,195.3,A,Wheat,171.0,A,171.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+68,250,France,maize,2020,187.6,A,Maize (corn),164.2,A,164.2,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+68,250,France,rice,2020,414.4,A,Rice,362.8,A,362.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+68,250,France,wheat,2020,200.4,A,Wheat,175.5,A,175.5,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+75,270,Gambia,maize,2020,621.3,A,Maize (corn),32000.0,A,32000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+75,270,Gambia,rice,2020,582.5,A,Rice,30000.0,A,30000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+73,268,Georgia,maize,2020,222.1,A,Maize (corn),690.4,A,690.4,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+73,268,Georgia,wheat,2020,216.3,A,Wheat,672.6,A,672.6,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+79,276,Germany,maize,2020,190.2,A,Maize (corn),166.6,A,166.6,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+79,276,Germany,wheat,2020,196.6,A,Wheat,172.1,A,172.1,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+81,288,Ghana,maize,2020,293.2,A,Maize (corn),1640.7,A,1640.7,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+81,288,Ghana,rice,2020,408.6,A,Rice,2286.1,A,2286.1,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+84,300,Greece,maize,2020,242.9,A,Maize (corn),212.7,A,212.7,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+84,300,Greece,rice,2020,286.2,A,Rice,250.6,A,250.6,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+84,300,Greece,wheat,2020,252.0,A,Wheat,220.7,A,220.7,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+86,308,Grenada,maize,2020,1138.7,A,Maize (corn),3074.5,A,3074.5,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+90,324,Guinea,maize,2020,530.3,A,Maize (corn),5072000.0,A,5072000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+90,324,Guinea,rice,2020,1038.8,A,Rice,9936000.0,A,9936000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+97,348,Hungary,maize,2020,161.7,A,Maize (corn),49808.0,A,49808.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+97,348,Hungary,wheat,2020,177.9,A,Wheat,54802.0,A,54802.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+101,360,Indonesia,maize,2020,335.2,A,Maize (corn),4887526.6,A,4887526.6,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+101,360,Indonesia,rice,2020,355.8,A,Rice,5188120.0,A,5188120.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+102,364,Iran (Islamic Republic of),maize,2020,288.7,A,Maize (corn),35995000.0,A,35995000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+102,364,Iran (Islamic Republic of),rice,2020,788.7,A,Rice,98332000.0,A,98332000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+102,364,Iran (Islamic Republic of),wheat,2020,199.2,A,Wheat,24830000.0,A,24830000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+103,368,Iraq,maize,2020,304.5,A,Maize (corn),363000.0,A,363000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+103,368,Iraq,rice,2020,673.7,A,Rice,803000.0,A,803000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+103,368,Iraq,wheat,2020,358.2,A,Wheat,427000.0,A,427000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+104,372,Ireland,wheat,2020,197.4,A,Wheat,172.8,A,172.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+105,376,Israel,maize,2020,1328.1,A,Maize (corn),4572.0,A,4572.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+105,376,Israel,wheat,2020,252.4,A,Wheat,869.0,A,869.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+106,380,Italy,maize,2020,211.2,A,Maize (corn),184.9,A,184.9,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+106,380,Italy,rice,2020,481.8,A,Rice,421.9,A,421.9,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+106,380,Italy,wheat,2020,269.8,A,Wheat,236.2,A,236.2,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+109,388,Jamaica,maize,2020,4922.5,A,Maize (corn),700985.0,A,700985.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+110,392,Japan,rice,2020,2225.9,A,Rice,237666.7,A,237666.7,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+110,392,Japan,wheat,2020,389.0,A,Wheat,41533.3,A,41533.3,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+112,400,Jordan,maize,2020,282.0,A,Maize (corn),200.2,A,200.2,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+112,400,Jordan,wheat,2020,519.0,A,Wheat,368.5,A,368.5,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+108,398,Kazakhstan,maize,2020,177.4,A,Maize (corn),73274.0,A,73274.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+108,398,Kazakhstan,rice,2020,165.9,A,Rice,68500.0,A,68500.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+108,398,Kazakhstan,wheat,2020,189.2,A,Wheat,78129.0,A,78129.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+114,404,Kenya,maize,2020,291.2,A,Maize (corn),31000.0,A,31000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+114,404,Kenya,rice,2020,366.4,A,Rice,39000.0,A,39000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+114,404,Kenya,wheat,2020,344.0,A,Wheat,36620.0,A,36620.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+118,414,Kuwait,maize,2020,522.5,A,Maize (corn),160.0,A,160.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+118,414,Kuwait,wheat,2020,816.4,A,Wheat,250.0,A,250.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+113,417,Kyrgyzstan,maize,2020,210.5,A,Maize (corn),16280.0,A,16280.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+113,417,Kyrgyzstan,rice,2020,952.8,A,Rice,73692.0,A,73692.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+113,417,Kyrgyzstan,wheat,2020,208.1,A,Wheat,16098.0,A,16098.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+119,428,Latvia,wheat,2020,194.6,A,Wheat,170.4,A,170.4,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+122,426,Lesotho,maize,2020,183.3,A,Maize (corn),3020.0,A,3020.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+122,426,Lesotho,wheat,2020,316.3,A,Wheat,5210.0,A,5210.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+126,440,Lithuania,maize,2020,182.1,A,Maize (corn),159.4,A,159.4,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+126,440,Lithuania,wheat,2020,192.9,A,Wheat,168.9,A,168.9,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+256,442,Luxembourg,maize,2020,171.3,A,Maize (corn),150.0,A,150.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+256,442,Luxembourg,wheat,2020,196.2,A,Wheat,171.8,A,171.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+131,458,Malaysia,rice,2020,285.5,A,Rice,1200.0,A,1200.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+133,466,Mali,maize,2020,178.1,A,Maize (corn),102520.0,A,102520.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+133,466,Mali,rice,2020,270.2,A,Rice,155500.0,A,155500.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+138,484,Mexico,maize,2020,195.0,A,Maize (corn),4190.1,A,4190.1,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+138,484,Mexico,rice,2020,232.1,A,Rice,4985.8,A,4985.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+138,484,Mexico,wheat,2020,223.6,A,Wheat,4804.8,A,4804.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+141,496,Mongolia,wheat,2020,268.2,A,Wheat,754643.8,A,754643.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+143,504,Morocco,maize,2020,326.4,A,Maize (corn),3100.0,A,3100.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+143,504,Morocco,wheat,2020,270.6,A,Wheat,2570.0,A,2570.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+144,508,Mozambique,maize,2020,336.1,A,Maize (corn),23350.0,A,23350.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+144,508,Mozambique,rice,2020,737.2,A,Rice,51210.0,A,51210.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+144,508,Mozambique,wheat,2020,669.4,A,Wheat,46500.0,A,46500.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+147,516,Namibia,maize,2020,304.3,A,Maize (corn),5009.0,A,5009.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+147,516,Namibia,wheat,2020,331.4,A,Wheat,5456.0,A,5456.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+149,524,Nepal,maize,2020,272.1,A,Maize (corn),32200.0,A,32200.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+149,524,Nepal,rice,2020,262.5,A,Rice,31070.0,A,31070.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+149,524,Nepal,wheat,2020,295.2,A,Wheat,34930.0,A,34930.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+150,528,Netherlands (Kingdom of the),wheat,2020,207.4,A,Wheat,181.5,A,181.5,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+153,540,New Caledonia,maize,2020,534.8,A,Maize (corn),56001.0,A,56001.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+153,540,New Caledonia,wheat,2020,570.2,A,Wheat,59701.0,A,59701.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+156,554,New Zealand,maize,2020,272.4,A,Maize (corn),420.1,A,420.1,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+156,554,New Zealand,wheat,2020,269.8,A,Wheat,416.0,A,416.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+157,558,Nicaragua,maize,2020,303.2,A,Maize (corn),10413.0,A,10413.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+158,562,Niger,maize,2020,338.8,A,Maize (corn),195000.0,A,195000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+158,562,Niger,rice,2020,637.6,A,Rice,367000.0,A,367000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+158,562,Niger,wheat,2020,312.7,A,Wheat,180000.0,A,180000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+159,566,Nigeria,maize,2020,245.8,A,Maize (corn),88210.0,A,88210.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+159,566,Nigeria,rice,2020,485.7,A,Rice,174280.0,A,174280.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+154,807,North Macedonia,maize,2020,215.7,A,Maize (corn),11680.4,A,11680.4,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+154,807,North Macedonia,rice,2020,345.7,A,Rice,18718.9,A,18718.9,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+154,807,North Macedonia,wheat,2020,195.3,A,Wheat,10573.3,A,10573.3,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+162,578,Norway,wheat,2020,373.4,A,Wheat,3516.0,A,3516.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+221,512,Oman,maize,2020,249.9,A,Maize (corn),96.1,A,96.1,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+221,512,Oman,wheat,2020,929.8,A,Wheat,357.5,A,357.5,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+165,586,Pakistan,maize,2020,242.8,A,Maize (corn),39293.4,A,39293.4,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+165,586,Pakistan,rice,2020,656.6,A,Rice,106267.8,A,106267.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+165,586,Pakistan,wheat,2020,286.9,A,Wheat,46433.3,A,46433.3,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+299,275,Palestine,wheat,2020,587.5,A,Wheat,2022.5,A,2022.5,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+166,591,Panama,maize,2020,450.8,A,Maize (corn),450.8,A,450.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+166,591,Panama,rice,2020,528.2,A,Rice,528.2,A,528.2,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+169,600,Paraguay,maize,2020,117.7,A,Maize (corn),797000.0,A,797000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+169,600,Paraguay,rice,2020,233.3,A,Rice,1580000.0,A,1580000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+169,600,Paraguay,wheat,2020,214.3,A,Wheat,1451000.0,A,1451000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+170,604,Peru,maize,2020,552.5,A,Maize (corn),1931.0,A,1931.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+170,604,Peru,rice,2020,334.6,A,Rice,1169.3,A,1169.3,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+170,604,Peru,wheat,2020,540.2,A,Wheat,1887.9,A,1887.9,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+171,608,Philippines,maize,2020,253.5,A,Maize (corn),12580.0,A,12580.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+171,608,Philippines,rice,2020,337.7,A,Rice,16760.0,A,16760.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+173,616,Poland,maize,2020,153.6,A,Maize (corn),599.0,A,599.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+173,616,Poland,wheat,2020,192.1,A,Wheat,749.0,A,749.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+174,620,Portugal,maize,2020,199.1,A,Maize (corn),174.3,A,174.3,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+174,620,Portugal,rice,2020,430.8,A,Rice,377.2,A,377.2,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+174,620,Portugal,wheat,2020,233.8,A,Wheat,204.7,A,204.7,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+179,634,Qatar,maize,2020,274.7,A,Maize (corn),1000.0,A,1000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+179,634,Qatar,wheat,2020,494.5,A,Wheat,1800.0,A,1800.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+117,410,Republic of Korea,rice,2020,2087.2,A,Rice,2463500.0,A,2463500.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+146,498,Republic of Moldova,maize,2020,180.6,A,Maize (corn),3128.0,A,3128.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+146,498,Republic of Moldova,wheat,2020,173.9,A,Wheat,3012.0,A,3012.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+183,642,Romania,maize,2020,190.9,A,Maize (corn),810.0,A,810.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+183,642,Romania,wheat,2020,186.1,A,Wheat,790.0,A,790.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+185,643,Russian Federation,maize,2020,150.9,A,Maize (corn),10881.0,A,10881.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+185,643,Russian Federation,rice,2020,258.0,A,Rice,18603.0,A,18603.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+185,643,Russian Federation,wheat,2020,169.8,A,Wheat,12240.0,A,12240.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+184,646,Rwanda,maize,2020,357.8,A,Maize (corn),337463.4,A,337463.4,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+184,646,Rwanda,rice,2020,868.4,A,Rice,819118.0,A,819118.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+184,646,Rwanda,wheat,2020,587.7,A,Wheat,554401.0,A,554401.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+189,662,Saint Lucia,maize,2020,3309.3,A,Maize (corn),8935.0,A,8935.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+191,670,Saint Vincent and the Grenadines,maize,2020,1292.8,A,Maize (corn),3490.7,A,3490.7,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+194,682,Saudi Arabia,maize,2020,1210.7,A,Maize (corn),4540.0,A,4540.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+194,682,Saudi Arabia,wheat,2020,701.3,A,Wheat,2630.0,A,2630.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+195,686,Senegal,maize,2020,302.6,A,Maize (corn),174185.5,A,174185.5,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+195,686,Senegal,rice,2020,225.9,A,Rice,130000.0,A,130000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+272,688,Serbia,maize,2020,158.1,A,Maize (corn),16305.5,A,16305.5,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+272,688,Serbia,wheat,2020,174.2,A,Wheat,17969.4,A,17969.4,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+199,703,Slovakia,maize,2020,153.6,A,Maize (corn),134.5,A,134.5,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+199,703,Slovakia,wheat,2020,173.9,A,Wheat,152.3,A,152.3,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+198,705,Slovenia,maize,2020,142.8,A,Maize (corn),125.0,A,125.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+198,705,Slovenia,wheat,2020,169.3,A,Wheat,148.2,A,148.2,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+202,710,South Africa,maize,2020,146.6,A,Maize (corn),2413.1,A,2413.1,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+202,710,South Africa,wheat,2020,295.5,A,Wheat,4864.0,A,4864.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+203,724,Spain,maize,2020,222.7,A,Maize (corn),195.0,A,195.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+203,724,Spain,rice,2020,362.1,A,Rice,317.0,A,317.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+203,724,Spain,wheat,2020,221.5,A,Wheat,193.9,A,193.9,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+38,144,Sri Lanka,maize,2020,334.0,A,Maize (corn),61990.0,A,61990.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+38,144,Sri Lanka,rice,2020,266.1,A,Rice,49395.1,A,49395.1,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+207,740,Suriname,maize,2020,858.3,A,Maize (corn),7990.0,A,7990.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+207,740,Suriname,rice,2020,220.2,A,Rice,2050.0,A,2050.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+210,752,Sweden,wheat,2020,169.6,A,Wheat,1561.8,A,1561.8,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+211,756,Switzerland,maize,2020,323.8,A,Maize (corn),304.0,A,304.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+211,756,Switzerland,rice,2020,1065.1,A,Rice,1000.0,A,1000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+211,756,Switzerland,wheat,2020,500.6,A,Wheat,470.0,A,470.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+216,764,Thailand,maize,2020,245.7,A,Maize (corn),7690.0,A,7690.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+216,764,Thailand,rice,2020,294.0,A,Rice,9199.4,A,9199.4,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+176,626,Timor-Leste,rice,2020,1490.0,A,Rice,1490.0,A,1490.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+217,768,Togo,maize,2020,274.5,A,Maize (corn),158000.0,A,158000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+217,768,Togo,rice,2020,298.8,A,Rice,172000.0,A,172000.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+219,776,Tonga,maize,2020,1182.8,A,Maize (corn),2720.0,A,2720.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+220,780,Trinidad and Tobago,rice,2020,438.5,A,Rice,2960.0,A,2960.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+222,788,Tunisia,wheat,2020,254.6,A,Wheat,716.0,A,716.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+223,792,Türkiye,maize,2020,172.6,A,Maize (corn),1209.3,A,1209.3,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+223,792,Türkiye,rice,2020,550.6,A,Rice,3859.0,A,3859.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+223,792,Türkiye,wheat,2020,214.3,A,Wheat,1501.7,A,1501.7,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+230,804,Ukraine,maize,2020,173.2,A,Maize (corn),4669.0,A,4669.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+230,804,Ukraine,rice,2020,321.4,A,Rice,8664.0,A,8664.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+230,804,Ukraine,wheat,2020,186.1,A,Wheat,5018.0,A,5018.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+229,826,United Kingdom of Great Britain and Northern Ireland,wheat,2020,212.5,A,Wheat,165.7,A,165.7,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+231,840,United States of America,maize,2020,169.0,A,Maize (corn),169.0,A,169.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+231,840,United States of America,rice,2020,295.0,A,Rice,295.0,A,295.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+231,840,United States of America,wheat,2020,184.0,A,Wheat,184.0,A,184.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+234,858,Uruguay,maize,2020,206.4,A,Maize (corn),8671.0,A,8671.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+234,858,Uruguay,rice,2020,214.7,A,Rice,9020.0,A,9020.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+234,858,Uruguay,wheat,2020,208.0,A,Wheat,8738.0,A,8738.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+237,704,Viet Nam,maize,2020,278.0,A,Maize (corn),6451347.9,A,6451347.9,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+237,704,Viet Nam,rice,2020,292.2,A,Rice,6781682.3,A,6781682.3,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+249,887,Yemen,maize,2020,410.9,A,Maize (corn),305285.0,A,305285.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+249,887,Yemen,wheat,2020,531.0,A,Wheat,394545.0,A,394545.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+251,894,Zambia,maize,2020,143.4,A,Maize (corn),2630.0,A,2630.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+251,894,Zambia,rice,2020,1031.9,A,Rice,18930.0,A,18930.0,A,FAOSTAT PP; 2020 annual value; primary product at farm gate,strict_faostat_2020_usd
+100,356,India,wheat,2020,259.05,SUPP_MSP,Wheat (MSP RMS 2020-21),19250.0,GoI_MSP,19250.0,GoI_MSP,GoI CACP/PIB RMS 2020-21 official MSP (1925 INR/q) / WB WDI 2020 FX (74.31 INR/USD),official_national_supplement_2020
+100,356,India,rice,2020,251.38,SUPP_MSP,Paddy Common (MSP KMS 2020-21),18680.0,GoI_MSP,18680.0,GoI_MSP,GoI CACP/PIB KMS 2020-21 official MSP (1868 INR/q) / WB WDI 2020 FX (74.31 INR/USD),official_national_supplement_2020
+100,356,India,maize,2020,248.96,SUPP_MSP,Maize (MSP KMS 2020-21),18500.0,GoI_MSP,18500.0,GoI_MSP,GoI CACP/PIB KMS 2020-21 official MSP (1850 INR/q) / WB WDI 2020 FX (74.31 INR/USD),official_national_supplement_2020
+28,104,Myanmar,rice,2020,506.51,SUPP_LCU,Rice,700000.0,A,700000.0,A,"FAOSTAT 2020 official LCU (700,000 MMK/t, flag A) / WB WDI 2020 FX (1382.00 MMK/USD)",official_faostat_lcu_fx_2020
+28,104,Myanmar,wheat,2020,585.28,SUPP_LCU,Wheat,808860.0,A,808860.0,A,"FAOSTAT 2020 official LCU (808,860 MMK/t, flag A) / WB WDI 2020 FX (1382.00 MMK/USD)",official_faostat_lcu_fx_2020
+28,104,Myanmar,maize,2020,331.59,SUPP_LCU,Maize (corn),458260.0,A,458260.0,A,"FAOSTAT 2020 official LCU (458,260 MMK/t, flag A) / WB WDI 2020 FX (1382.00 MMK/USD)",official_faostat_lcu_fx_2020
+2,004,Afghanistan,wheat,2020,293.26,SUPP_PPI,Wheat,22525.5,PPI_2020,22525.5,PPI_2020,"FAOSTAT 2018 LCU (21730.6 AFN/t, flag A) * PPI(115.62/111.54) / WB WDI 2020 FX (76.81)",official_faostat_ppi_2020
+2,004,Afghanistan,rice,2020,612.9,SUPP_PPI,Rice,47076.5,PPI_2020,47076.5,PPI_2020,"FAOSTAT 2018 LCU (45515.5 AFN/t, flag A) * PPI(114.30/110.51) / WB WDI 2020 FX (76.81)",official_faostat_ppi_2020
+2,004,Afghanistan,maize,2020,214.75,SUPP_PPI,Maize (corn),16495.0,PPI_2020,16495.0,PPI_2020,"FAOSTAT 2018 LCU (19160.0 AFN/t, flag A) * PPI(97.05/112.73) / WB WDI 2020 FX (76.81)",official_faostat_ppi_2020
+9,032,Argentina,wheat,2020,137.75,SUPP_PPI,Wheat,9717.0,PPI_2020,9091.1,PPI_2020,"FAOSTAT 2014 LCU (1700 ARS/t, flag A) * PPI(440.18/77.01) / WB WDI 2020 FX (70.54 ARS/USD)",official_faostat_ppi_2020
+9,032,Argentina,maize,2020,77.91,SUPP_PPI,Maize (corn),5496.0,PPI_2020,5288.9,PPI_2020,"FAOSTAT 2014 LCU (1202 ARS/t, flag A) * PPI(343.98/75.23) / WB WDI 2020 FX (70.54 ARS/USD)",official_faostat_ppi_2020
+9,032,Argentina,rice,2020,68.75,SUPP_PPI,Rice,4849.5,PPI_2020,4781.2,PPI_2020,"FAOSTAT 2014 LCU (2130 ARS/t, flag A) * PPI(211.10/92.72) / WB WDI 2020 FX (70.54 ARS/USD)",official_faostat_ppi_2020
+235,860,Uzbekistan,wheat,2022,122.1,SUPP_2022,Wheat,1349680.0,A,1349680.0,A,"FAOSTAT 2022 official USD (122.1 USD/t, flag A; nearest official year to 2020)",official_faostat_nearest_year
+235,860,Uzbekistan,rice,2022,464.0,SUPP_2022,Rice,5126980.0,A,5126980.0,A,"FAOSTAT 2022 official USD (464.0 USD/t, flag A; nearest official year to 2020)",official_faostat_nearest_year
+235,860,Uzbekistan,maize,2022,263.7,SUPP_2022,Maize (corn),2914180.0,A,2914180.0,A,"FAOSTAT 2022 official USD (263.7 USD/t, flag A; nearest official year to 2020)",official_faostat_nearest_year
+215,834,United Republic of Tanzania,wheat,2020,432.58,SUPP_PPI,Wheat,994838.7,PPI_2020,994838.7,PPI_2020,"FAOSTAT 2016 LCU (854369 TZS/t, flag A) * PPI(123.16/105.77) / WB WDI 2020 FX (2299.80)",official_faostat_ppi_2020
+215,834,United Republic of Tanzania,rice,2020,367.09,SUPP_PPI,Rice,844235.7,PPI_2020,844235.7,PPI_2020,"FAOSTAT 2016 LCU (677121 TZS/t, flag A) * PPI(126.70/101.62) / WB WDI 2020 FX (2299.80)",official_faostat_ppi_2020
+215,834,United Republic of Tanzania,maize,2016,197.8,SUPP_2016,Maize (corn),430635.7,A,430635.7,A,"FAOSTAT 2016 official USD (197.8 USD/t, flag A; nearest official year to 2020)",official_faostat_nearest_year
+59,818,Egypt,rice,2020,462.48,SUPP_PPI,Rice,7288.3,PPI_2020,7288.3,PPI_2020,"FAOSTAT 2018 LCU (3,552.0/t, flag A) * PPI(334.48/163.01) / FAOSTAT 2020 FX (15.7592)",official_faostat_ppi_2020
+208,762,Tajikistan,wheat,2020,181.65,SUPP_PPI,Wheat,1874.9,PPI_2020,1874.9,PPI_2020,"FAOSTAT 2019 LCU (1,883.9/t, flag A) * PPI(127.78/128.39) / FAOSTAT 2020 FX (10.3219)",official_faostat_ppi_2020
+208,762,Tajikistan,rice,2020,421.48,SUPP_PPI,Rice,4350.5,PPI_2020,4350.5,PPI_2020,"FAOSTAT 2019 LCU (4,181.4/t, flag A) * PPI(152.33/146.41) / FAOSTAT 2020 FX (10.3219)",official_faostat_ppi_2020
+208,762,Tajikistan,maize,2020,193.42,SUPP_PPI,Maize (corn),1996.5,PPI_2020,1996.5,PPI_2020,"FAOSTAT 2019 LCU (2,002.8/t, flag A) * PPI(129.64/130.05) / FAOSTAT 2020 FX (10.3219)",official_faostat_ppi_2020
+129,450,Madagascar,rice,2020,298.44,SUPP_PPI,Rice,1130432.4,PPI_2020,1130432.4,PPI_2020,"FAOSTAT 2019 LCU (966,000.0/t, flag A) * PPI(140.52/120.08) / FAOSTAT 2020 FX (3787.7541)",official_faostat_ppi_2020
+212,760,Syrian Arab Republic,wheat,2020,393.44,SUPP_PPI,Wheat,345417.1,PPI_2020,345417.1,PPI_2020,"FAOSTAT 2017 LCU (130,000.0/t, flag A) * PPI(402.65/151.54) / FAOSTAT 2020 FX (877.9453)",official_faostat_ppi_2020
+212,760,Syrian Arab Republic,maize,2020,266.74,SUPP_PPI,Maize (corn),234181.0,PPI_2020,234181.0,PPI_2020,"FAOSTAT 2017 LCU (295,000.0/t, flag A) * PPI(176.12/221.86) / FAOSTAT 2020 FX (877.9453)",official_faostat_ppi_2020
+120,418,Lao People's Democratic Republic,rice,2020,315.42,SUPP_PPI,Rice,2853193.9,PPI_2020,2853193.9,PPI_2020,"FAOSTAT 2013 LCU (2,496,235.3/t, flag A) * PPI(103.75/90.77) / FAOSTAT 2020 FX (9045.7878)",official_faostat_ppi_2020
+115,116,Cambodia,rice,2020,284.87,SUPP_PPI,Rice,1165919.9,PPI_2020,1165919.9,PPI_2020,"FAOSTAT 2012 LCU (1,082,000.0/t, flag A) * PPI(113.23/105.08) / FAOSTAT 2020 FX (4092.7832)",official_faostat_ppi_2020
+29,108,Burundi,rice,2020,351.82,SUPP_PPI,Rice,673752.1,PPI_2020,673752.1,PPI_2020,"FAOSTAT 2019 LCU (685,000.0/t, flag A) * PPI(143.76/146.16) / FAOSTAT 2020 FX (1915.0462)",official_faostat_ppi_2020
+238,231,Ethiopia,maize,2020,179.79,SUPP_PPI,Maize (corn),6279.5,PPI_2020,6279.5,PPI_2020,"FAOSTAT 2018 LCU (5,640.0/t, flag A) * PPI(145.13/130.35) / FAOSTAT 2020 FX (34.9272)",official_faostat_ppi_2020
+19,068,Bolivia (Plurinational State of),maize,2020,405.82,SUPP_PPI,Maize (corn),2804.2,PPI_2020,2804.2,PPI_2020,"FAOSTAT 2018 LCU (2,714.7/t, flag A) * PPI(129.73/125.59) / FAOSTAT 2020 FX (6.9100)",official_faostat_ppi_2020
+19,068,Bolivia (Plurinational State of),rice,2020,326.84,SUPP_PPI,Rice,2258.4,PPI_2020,2258.4,PPI_2020,"FAOSTAT 2018 LCU (2,408.3/t, flag A) * PPI(95.25/101.57) / FAOSTAT 2020 FX (6.9100)",official_faostat_ppi_2020
+19,068,Bolivia (Plurinational State of),wheat,2020,385.08,SUPP_PPI,Wheat,2660.9,PPI_2020,2660.9,PPI_2020,"FAOSTAT 2018 LCU (2,408.6/t, flag A) * PPI(112.32/101.67) / FAOSTAT 2020 FX (6.9100)",official_faostat_ppi_2020
+143,504,Morocco,rice,2020,332.48,SUPP_PPI,Rice,3157.6,PPI_2020,3157.6,PPI_2020,"FAOSTAT 1998 LCU (2,800.0/t, flag A) * PPI(110.21/97.73) / FAOSTAT 2020 FX (9.4968)",official_faostat_ppi_2020
+-1,795,Turkmenistan,wheat,2020,185.43,PROXY_NBR,Wheat (neighbor median),,,,,"Sub-regional neighbor median across M49=398,860,762,417 (4 verified countries)",regional_neighbor_proxy_2020
+-1,795,Turkmenistan,rice,2020,442.74,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=398,860,762,031 (4 verified countries)",regional_neighbor_proxy_2020
+-1,795,Turkmenistan,maize,2020,201.96,PROXY_NBR,Maize (neighbor median),,,,,"Sub-regional neighbor median across M49=398,860,762,417 (4 verified countries)",regional_neighbor_proxy_2020
+-1,434,Libya,wheat,2020,312.8,PROXY_NBR,Wheat (neighbor median),,,,,"Sub-regional neighbor median across M49=818,788,012,504 (4 verified countries)",regional_neighbor_proxy_2020
+-1,434,Libya,rice,2020,397.48,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=504,818 (2 verified countries)",regional_neighbor_proxy_2020
+-1,434,Libya,maize,2020,339.95,PROXY_NBR,Maize (neighbor median),,,,,"Sub-regional neighbor median across M49=818,788,504 (2 verified countries)",regional_neighbor_proxy_2020
+-1,478,Mauritania,rice,2020,270.2,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=686,466,504 (3 verified countries)",regional_neighbor_proxy_2020
+-1,478,Mauritania,wheat,2020,355.0,PROXY_NBR,Wheat (neighbor median),,,,,"Sub-regional neighbor median across M49=504,012,818 (3 verified countries)",regional_neighbor_proxy_2020
+-1,478,Mauritania,maize,2020,302.6,PROXY_NBR,Maize (neighbor median),,,,,"Sub-regional neighbor median across M49=686,466,504 (3 verified countries)",regional_neighbor_proxy_2020
+-1,729,Sudan,wheat,2020,355.0,PROXY_NBR,Wheat (neighbor median),,,,,"Sub-regional neighbor median across M49=818,404,012 (3 verified countries)",regional_neighbor_proxy_2020
+-1,729,Sudan,rice,2020,367.09,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=818,834,404 (3 verified countries)",regional_neighbor_proxy_2020
+-1,729,Sudan,maize,2020,291.2,PROXY_NBR,Maize (neighbor median),,,,,"Sub-regional neighbor median across M49=818,231,404 (3 verified countries)",regional_neighbor_proxy_2020
+-1,728,South Sudan,rice,2020,366.4,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=834,108,404 (3 verified countries)",regional_neighbor_proxy_2020
+-1,180,Democratic Republic of the Congo,rice,2020,366.75,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=108,834,404,894 (4 verified countries)",regional_neighbor_proxy_2020
+-1,624,Guinea-Bissau,rice,2020,270.2,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=686,466,288 (3 verified countries)",regional_neighbor_proxy_2020
+-1,624,Guinea-Bissau,maize,2020,293.2,PROXY_NBR,Maize (neighbor median),,,,,"Sub-regional neighbor median across M49=686,466,288 (3 verified countries)",regional_neighbor_proxy_2020
+-1,454,Malawi,rice,2020,552.14,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=834,508,894,108 (4 verified countries)",regional_neighbor_proxy_2020
+-1,454,Malawi,maize,2020,197.8,PROXY_NBR,Maize (neighbor median),,,,,"Sub-regional neighbor median across M49=508,834,894 (3 verified countries)",regional_neighbor_proxy_2020
+-1,566,Nigeria,wheat,2020,368.1,PROXY_NBR,Wheat (neighbor median),,,,,"Sub-regional neighbor median across M49=818,012,231 (2 verified countries)",regional_neighbor_proxy_2020
+-1,706,Somalia,maize,2020,197.8,PROXY_NBR,Maize (neighbor median),,,,,"Sub-regional neighbor median across M49=231,404,834 (3 verified countries)",regional_neighbor_proxy_2020
+-1,706,Somalia,rice,2020,366.75,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=404,834 (2 verified countries)",regional_neighbor_proxy_2020
+-1,024,Angola,maize,2020,146.6,PROXY_NBR,Maize (neighbor median),,,,,"Sub-regional neighbor median across M49=894,508,710 (3 verified countries)",regional_neighbor_proxy_2020
+-1,716,Zimbabwe,wheat,2020,432.58,PROXY_NBR,Wheat (neighbor median),,,,,"Sub-regional neighbor median across M49=710,508,834 (3 verified countries)",regional_neighbor_proxy_2020
+-1,716,Zimbabwe,maize,2020,146.6,PROXY_NBR,Maize (neighbor median),,,,,"Sub-regional neighbor median across M49=710,894,508 (3 verified countries)",regional_neighbor_proxy_2020
+-1,716,Zimbabwe,rice,2020,737.2,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=508,894,834 (3 verified countries)",regional_neighbor_proxy_2020
+-1,894,Zambia,wheat,2020,364.04,PROXY_NBR,Wheat (neighbor median),,,,,"Sub-regional neighbor median across M49=710,834 (2 verified countries)",regional_neighbor_proxy_2020
+-1,231,Ethiopia,rice,2020,366.75,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=404,834 (2 verified countries)",regional_neighbor_proxy_2020
+-1,231,Ethiopia,wheat,2020,381.2,PROXY_NBR,Wheat (neighbor median),,,,,"Sub-regional neighbor median across M49=404,834,818 (3 verified countries)",regional_neighbor_proxy_2020
+-1,012,Algeria,maize,2020,339.95,PROXY_NBR,Maize (neighbor median),,,,,"Sub-regional neighbor median across M49=504,788,818 (2 verified countries)",regional_neighbor_proxy_2020
+-1,012,Algeria,rice,2020,397.48,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=504,818 (2 verified countries)",regional_neighbor_proxy_2020
+-1,158,Taiwan,rice,2020,294.0,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=156,764,704 (3 verified countries)",regional_neighbor_proxy_2020
+-1,158,Taiwan,wheat,2020,377.25,PROXY_NBR,Wheat (neighbor median),,,,,"Sub-regional neighbor median across M49=156,392 (2 verified countries)",regional_neighbor_proxy_2020
+-1,158,Taiwan,maize,2020,278.0,PROXY_NBR,Maize (neighbor median),,,,,"Sub-regional neighbor median across M49=156,764,704 (3 verified countries)",regional_neighbor_proxy_2020
+-1,408,North Korea,rice,2020,353.8,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=156,764 (2 verified countries)",regional_neighbor_proxy_2020
+-1,408,North Korea,wheat,2020,277.35,PROXY_NBR,Wheat (neighbor median),,,,,"Sub-regional neighbor median across M49=156,398 (2 verified countries)",regional_neighbor_proxy_2020
+-1,116,Cambodia,maize,2020,278.0,PROXY_NBR,Maize (neighbor median),,,,,"Sub-regional neighbor median across M49=764,704,104 (3 verified countries)",regional_neighbor_proxy_2020
+-1,784,United Arab Emirates,maize,2020,282.0,PROXY_NBR,Maize (neighbor median),,,,,"Sub-regional neighbor median across M49=682,512,400 (3 verified countries)",regional_neighbor_proxy_2020
+-1,682,Saudi Arabia,rice,2020,568.09,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=368,818 (2 verified countries)",regional_neighbor_proxy_2020
+-1,051,Armenia,maize,2020,222.1,PROXY_NBR,Maize (neighbor median),,,,,"Sub-regional neighbor median across M49=268,031,792 (3 verified countries)",regional_neighbor_proxy_2020
+-1,862,Venezuela,rice,2020,334.6,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=170,076,604 (3 verified countries)",regional_neighbor_proxy_2020
+-1,862,Venezuela,maize,2020,365.0,PROXY_NBR,Maize (neighbor median),,,,,"Sub-regional neighbor median across M49=170,076,604 (3 verified countries)",regional_neighbor_proxy_2020
+-1,320,Guatemala,maize,2020,293.55,PROXY_NBR,Maize (neighbor median),,,,,"Sub-regional neighbor median across M49=484,340,188 (2 verified countries)",regional_neighbor_proxy_2020
+-1,320,Guatemala,rice,2020,376.65,PROXY_NBR,Rice (neighbor median),,,,,"Sub-regional neighbor median across M49=484,340,188 (2 verified countries)",regional_neighbor_proxy_2020

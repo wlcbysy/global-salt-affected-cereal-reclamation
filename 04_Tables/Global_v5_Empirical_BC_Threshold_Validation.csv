@@ -1,0 +1,7 @@
+﻿source,country,rotation,empirical_arm,obs_year,emp_cumulative_bcr,emp_crosses_1,model_india_rw_gypsum_bcr_med,model_india_rw_gypsum_bcr_iqr,model_india_rw_gypsum100gr_bcr_med,model_crosses_1,threshold_match,accounting_boundary_note
+ICAR_CSSRI_AR_2023_Table11,India,Rice-Wheat,Gypsum @ 50% GR,1,0.73,False,1.3,"[1.2, 1.8]",0.7,True,False,Empirical=whole-system B:C (control 0.47-0.54); Model=incremental amendment B:C
+ICAR_CSSRI_AR_2023_Table11,India,Rice-Wheat,FGDG @ 50% GR,1,0.92,False,1.3,"[1.2, 1.8]",0.7,True,False,Empirical=whole-system B:C (control 0.47-0.54); Model=incremental amendment B:C
+ICAR_CSSRI_AR_2023_Table11,India,Rice-Wheat,Gypsum @ 50% GR,2,1.12,True,2.4,"[2.3, 3.2]",1.3,True,True,Empirical=whole-system B:C (control 0.47-0.54); Model=incremental amendment B:C
+ICAR_CSSRI_AR_2023_Table11,India,Rice-Wheat,FGDG @ 50% GR,2,1.12,True,2.4,"[2.3, 3.2]",1.3,True,True,Empirical=whole-system B:C (control 0.47-0.54); Model=incremental amendment B:C
+ICAR_CSSRI_AR_2023_Table11,India,Rice-Wheat,Gypsum @ 50% GR,3,1.7,True,3.4,"[3.2, 4.4]",1.8,True,True,Empirical=whole-system B:C (control 0.47-0.54); Model=incremental amendment B:C
+ICAR_CSSRI_AR_2023_Table11,India,Rice-Wheat,FGDG @ 50% GR,3,1.7,True,3.4,"[3.2, 4.4]",1.8,True,True,Empirical=whole-system B:C (control 0.47-0.54); Model=incremental amendment B:C

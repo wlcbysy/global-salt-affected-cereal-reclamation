@@ -1,0 +1,4 @@
+﻿metric,E0_baseline,E_D_drain_only,E_W_water_only,E_WD_irrig_full,irrig_hydro_gap_total,shapley_drainage,shapley_water_scarcity,shapley_drainage_share_pct,shapley_water_share_pct,rainfed_conversion_extra
+Allocated_Area_Mha,2.3929,2.5139,4.0101,4.1934,1.8005,0.1521,1.6483,8.5,91.5,0.4229
+Grain_6yr_Mt,18.7592,19.6331,31.2134,32.434,13.6748,1.0472,12.6275,7.7,92.3,3.0111
+Farmer_NPV_BUSD,2.8373,2.9576,4.7295,4.9062,2.0689,0.1485,1.9204,7.2,92.8,0.2499

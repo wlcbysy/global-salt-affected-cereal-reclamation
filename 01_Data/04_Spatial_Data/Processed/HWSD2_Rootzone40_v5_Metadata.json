@@ -1,0 +1,32 @@
+{
+  "source_raster": "01_Data/04_Spatial_Data/Raw/FAO_HWSD2/HWSD2.bil",
+  "source_sqlite": "01_Data/04_Spatial_Data/Raw/FAO_HWSD2/HWSD2.sqlite",
+  "source_sqlite_sha256_prefix": "e15379e80c075f4a",
+  "output_raster": "01_Data/04_Spatial_Data/Processed/HWSD2_Rootzone40_v5_5arcmin.tif",
+  "output_raster_sha256_prefix": "dd43cbf947b255b1",
+  "bands": [
+    "f_saline",
+    "f_sodic",
+    "f_saline_sodic",
+    "f_total_salt",
+    "f_sodic_gypsic2",
+    "f_salt_calcareous2",
+    "f_salt_poor_drain",
+    "w_sodic_gr_pure_t_ha",
+    "w_sodic_esp",
+    "w_sodic_cec",
+    "w_salt_ph",
+    "w_salt_ec"
+  ],
+  "diagnostic_standard": "USDA Handbook 60 + FAO WRB4 Topsoil Root-Zone (0-40 cm, 50/50 AVG of D1 & D2), excluding pyritic acid sulfate soils (*ti) and Histosols (HS*), requiring PH_WATER >= 7.0 for sodic/saline-sodic, native gypsum >= 2% wt, native CaCO3 >= 2% wt, and D1 (0-20 cm) component-level stoichiometric GR (ESP -> 10%).",
+  "global_3cereal_crop_area_Mha": {
+    "total": 19.0202,
+    "irrigated": 7.7415,
+    "rainfed": 11.2786
+  },
+  "global_non_overlapping_physical_Mha": {
+    "total": 15.7821,
+    "irrigated": 5.7196
+  },
+  "base_rows": 26346
+}

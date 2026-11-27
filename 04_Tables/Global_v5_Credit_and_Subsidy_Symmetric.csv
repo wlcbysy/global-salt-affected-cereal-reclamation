@@ -1,0 +1,25 @@
+﻿lever_type,baseline_ref,lever_param,allocated_area_Mha,delta_area_Mha,grain_6yr_Mt,delta_grain_Mt,farmer_npv_BUSD,public_fiscal_cost_BUSD,fiscal_cost_per_add_ha_usd,fiscal_cost_per_add_t_grain_usd,deadweight_share_pct,social_BCR_MCF115,kh_net_welfare_BUSD,kh_resource_bcr
+Decoupled_Loan_Stress,r_eval=5% fixed,r_loan=3%,2.4098,0.0169,18.8402,0.081,2.8908,0.0,,,,,,
+Decoupled_Loan_Stress,r_eval=5% fixed,r_loan=5%,2.3929,0.0,18.7592,0.0,2.8373,0.0,,,,,,
+Decoupled_Loan_Stress,r_eval=5% fixed,r_loan=8%,2.3383,-0.0546,18.5101,-0.249,2.7576,0.0,,,,,,
+Decoupled_Loan_Stress,r_eval=5% fixed,r_loan=12%,2.3017,-0.0912,18.3025,-0.457,2.6511,0.0,,,,,,
+Decoupled_Loan_Stress,r_eval=5% fixed,r_loan=15%,2.2734,-0.1195,18.1639,-0.595,2.5716,0.0,,,,,,
+Decoupled_Loan_Stress,r_eval=5% fixed,r_loan=20%,2.2494,-0.1435,18.0261,-0.733,2.4384,0.0,,,,,,
+Binding_Credit_Rationing,vs r_loan=5% uncapped,Cap<=$500/ha,1.9299,-0.463,12.3057,-6.454,1.6788,0.0,,,,,,
+Targeted_Conditional_Guarantee,vs Cap<=$500/ha,Targeted_vs_Cap500,2.3929,0.463,18.7592,6.454,2.8373,0.143,308.0,22.1,16.7,7.43,1.168,2.53
+Binding_Credit_Rationing,vs r_loan=5% uncapped,Cap<=$300/ha,1.5005,-0.8924,8.3244,-10.435,0.8654,0.0,,,,,,
+Targeted_Conditional_Guarantee,vs Cap<=$300/ha,Targeted_vs_Cap300,2.3929,0.8924,18.7592,10.435,2.8373,0.166,186.0,15.9,16.7,10.71,1.989,3.24
+Priced_Green_Credit_Reform,vs r_loan=15%,Credit_Reform_15_to_5pct,2.3929,0.1195,18.7592,0.595,2.8373,0.224,1874.0,376.2,93.7,0.06,-0.046,0.74
+Priced_Green_Credit_Reform,vs r_loan=12%,Credit_Reform_12_to_3pct,2.4098,0.1081,18.8402,0.538,2.8908,0.28,2586.0,519.8,94.5,0.04,-0.059,0.66
+Year0_Upfront_Subsidy_r15,vs r_loan=15%,Y0_sub=20%,2.4125,0.1391,18.8519,0.688,2.9031,0.289,2075.0,419.4,92.8,0.05,-0.031,0.82
+PV_Neutral_CostShare_r15,vs r_loan=15%,PV_share=10%,2.3444,0.071,18.7917,0.628,2.8318,0.269,3788.0,428.4,93.9,0.05,-0.029,0.85
+Year0_Upfront_Subsidy_r15,vs r_loan=15%,Y0_sub=30%,2.4879,0.2145,19.4934,1.329,3.0822,0.466,2174.0,350.7,86.1,0.04,-0.059,0.84
+PV_Neutral_CostShare_r15,vs r_loan=15%,PV_share=15%,2.3679,0.0945,19.0695,0.906,2.9686,0.415,4397.0,458.8,91.2,0.03,-0.054,0.82
+Year0_Upfront_Subsidy_r15,vs r_loan=15%,Y0_sub=50%,2.5624,0.289,19.8728,1.709,3.4618,0.808,2797.0,473.1,82.8,0.01,-0.128,0.75
+PV_Neutral_CostShare_r15,vs r_loan=15%,PV_share=25%,2.5131,0.2397,19.9731,1.809,3.2567,0.738,3077.0,407.7,85.6,0.01,-0.113,0.78
+Year0_Upfront_Subsidy_r12,vs r_loan=12%,Y0_sub=20%,2.4317,0.13,19.1039,0.801,2.972,0.294,2262.0,367.0,92.6,0.05,-0.034,0.84
+PV_Neutral_CostShare_r12,vs r_loan=12%,PV_share=10%,2.3637,0.062,18.8983,0.596,2.9151,0.271,4379.0,455.7,94.0,0.04,-0.033,0.83
+Year0_Upfront_Subsidy_r12,vs r_loan=12%,Y0_sub=30%,2.4883,0.1866,19.4981,1.196,3.1463,0.466,2500.0,390.2,87.6,0.03,-0.064,0.81
+PV_Neutral_CostShare_r12,vs r_loan=12%,PV_share=15%,2.4257,0.124,19.3555,1.053,3.0539,0.423,3411.0,401.6,90.6,0.03,-0.057,0.82
+Year0_Upfront_Subsidy_r12,vs r_loan=12%,Y0_sub=50%,2.6241,0.3224,20.1313,1.829,3.5107,0.841,2608.0,459.7,81.0,-0.02,-0.161,0.71
+PV_Neutral_CostShare_r12,vs r_loan=12%,PV_share=25%,2.5667,0.265,20.3583,2.056,3.3465,0.766,2890.0,372.5,83.4,-0.0,-0.13,0.78

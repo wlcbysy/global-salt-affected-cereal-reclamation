@@ -1,0 +1,35 @@
+﻿cohort,test,estimate,se,p_val,detail
+All_Clean_Field,Egger_Fixed_SamplingSE_WLS,1.227,0.5105,0.0171,k=214 studies; regressed on pure sampling SE (se_within); intercept=0.227
+All_Clean_Field,Egger_Nakagawa_InvSqrtNeff_WLS,-0.0722,0.1763,0.6825,k=214 studies; Nakagawa 2022 modified Egger on 1/sqrt(n_eff)
+All_Clean_Field,Egger_Strict_ObservedSD_WLS,2.1392,0.6514,0.0023,k=37 studies with observed SD + n>=2
+All_Clean_Field,Egger_Nakagawa_StrictObsSD_WLS,-0.2183,0.3224,0.5028,k=37 observed-SD studies; Nakagawa 2022 1/sqrt(n_eff) check
+All_Clean_Field,Neff_Clumping_Audit,78.4,,,"78.4% pairs at n_eff in {1.0, 1.5}; 17.3% studies (37/214) observed SD (82.7% CV-imputed)"
+All_Clean_Field,Observed_SD_Only_CHE_REML_Pct,33.97,,,"k=37 studies, n=245 pairs with observed SD (82.7% studies CV-imputed)"
+All_Clean_Field,Trim_and_Fill_L0,35.41,,,k0_imputed=0 (matches unadjusted CHE-REML=35.41%; 2-level DL RE mean=33.10%)
+All_Clean_Field,Rosenberg_Fail_Safe_N_RE,11583.0,,,Rosenberg 2005 RE weighted FSN; threshold 5k+10=1080
+All_Clean_Field,Leave_One_Study_Out_Range_Pct,35.41,,,"[34.62%, 36.05%] exact 3-level CHE-REML across 214 exclusions"
+All_Clean_Field,Moderator_MultiYear_vs_1Yr,-0.0244,0.0407,0.5501,"k=214 (1yr=86, >=2yr=128)"
+All_Clean_Field,Moderator_Baseline_logECe_Harmonized,0.0668,0.0438,0.1334,k=52 studies (EC_1:5 converted x7.5 to ECe)
+All_Clean_Field,Moderator_Baseline_logECe_Sens_Clay5_8x,0.0755,0.0463,0.1093,k=52 studies; Slavich-Petterson Clay5_8x sensitivity
+All_Clean_Field,Moderator_Baseline_logECe_Sens_Coarse9_0x,0.0607,0.0419,0.1532,k=52 studies; Slavich-Petterson Coarse9_0x sensitivity
+All_Clean_Field,Moderator_Baseline_logECe_ExplicitOnly,0.0649,0.0853,0.4537,k=30 studies reporting explicit saturated-paste ECe
+All_Clean_Field,Moderator_Figure_Digitized_Share,0.0518,0.0488,0.29,k=214 studies; table/text vs figure digitization bias check
+Verified_Core_Amendments,Egger_Fixed_SamplingSE_WLS,1.4292,0.7686,0.0659,k=103 studies; regressed on pure sampling SE (se_within); intercept=0.236
+Verified_Core_Amendments,Egger_Nakagawa_InvSqrtNeff_WLS,-0.1928,0.2697,0.4763,k=103 studies; Nakagawa 2022 modified Egger on 1/sqrt(n_eff)
+Verified_Core_Amendments,Egger_Strict_ObservedSD_WLS,2.0052,0.7507,0.0156,k=20 studies with observed SD + n>=2
+Verified_Core_Amendments,Egger_Nakagawa_StrictObsSD_WLS,0.2063,0.3779,0.5917,k=20 observed-SD studies; Nakagawa 2022 1/sqrt(n_eff) check
+Verified_Core_Amendments,Neff_Clumping_Audit,79.1,,,"79.1% pairs at n_eff in {1.0, 1.5}; 19.4% studies (20/103) observed SD (80.6% CV-imputed)"
+Verified_Core_Amendments,Observed_SD_Only_CHE_REML_Pct,22.62,,,"k=20 studies, n=94 pairs with observed SD (80.6% studies CV-imputed)"
+Verified_Core_Amendments,Trim_and_Fill_L0,36.75,,,k0_imputed=0 (matches unadjusted CHE-REML=36.75%; 2-level DL RE mean=34.31%)
+Verified_Core_Amendments,Rosenberg_Fail_Safe_N_RE,4154.0,,,Rosenberg 2005 RE weighted FSN; threshold 5k+10=525
+Verified_Core_Amendments,Leave_One_Study_Out_Range_Pct,36.75,,,"[35.48%, 37.27%] exact 3-level CHE-REML across 103 exclusions"
+Verified_Core_Amendments,Moderator_MultiYear_vs_1Yr,-0.0538,0.0482,0.2661,"k=103 (1yr=40, >=2yr=63)"
+Verified_Core_Amendments,Moderator_Baseline_logECe_Harmonized,0.0286,0.0515,0.5823,k=36 studies (EC_1:5 converted x7.5 to ECe)
+Verified_Core_Amendments,Moderator_Baseline_logECe_Sens_Clay5_8x,0.0434,0.0556,0.4407,k=36 studies; Slavich-Petterson Clay5_8x sensitivity
+Verified_Core_Amendments,Moderator_Baseline_logECe_Sens_Coarse9_0x,0.02,0.0485,0.6826,k=36 studies; Slavich-Petterson Coarse9_0x sensitivity
+Verified_Core_Amendments,Moderator_Baseline_logECe_ExplicitOnly,0.1361,0.0958,0.1714,k=21 studies reporting explicit saturated-paste ECe
+Verified_Core_Amendments,Moderator_Figure_Digitized_Share,0.0305,0.0548,0.5785,k=103 studies; table/text vs figure digitization bias check
+Verified_Core_Amendments,Moderator_Gypsum_Sodic_vs_Saline,0.1105,0.1242,0.38,"k_sodic=32, k_saline=5"
+Verified_Core_Amendments,Moderator_LongDuration_Gt3Yr_vs_Le3Yr,0.0486,0.0859,0.5726,"k_gt3yr=8 (mean gain +41.8%), k_le3yr=95 (mean +34.4%)"
+Verified_Core_3Cereals,Sensitivity_Rice_Biochar_Excl_eja2026,16.52,0.0468,0.0522,"Full Rice|Biochar: k=5, n=56, +30.3% [-4.1, +77.2]; Excl. eja.2026.128269: k=4, n=15, +16.5% [-0.3, +36.2]"
+Verified_Core_3Cereals,Observed_SD_Only_CHE_REML_Pct,22.54,,,"k=16 studies, n=82 pairs with observed SD (78.7% studies CV-imputed)"

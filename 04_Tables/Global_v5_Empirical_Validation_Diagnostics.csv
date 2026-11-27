@@ -1,0 +1,7 @@
+﻿subset,n_units,mae_matched_usd_ha_yr,median_abs_err_matched_usd_ha_yr,median_bias_matched_usd_ha_yr,mae_6yr_usd_ha_yr,median_bias_6yr_usd_ha_yr,sign_hits_matched,sign_hits_6yr,naive_all_nonneg_hits,emp_loss_cases,loss_detected_matched,loss_detected_6yr
+StudyLevel_All_GrainOnly,21,181.9,159.4,-19.9,236.1,50.7,16,18,17,4,3,2
+StudyLevel_Strictly_Independent,5,195.7,178.0,33.8,347.4,317.3,5,5,4,1,1,1
+StudyLevel_Indep_AllNonCore,7,190.3,178.0,5.2,297.0,242.6,6,7,6,1,1,1
+StudyLevel_Overlaps_3Cereal,14,177.7,117.1,-34.9,205.6,40.7,10,11,11,3,2,1
+MatchedCells_All_GrainOnly,16,174.4,130.2,-35.0,193.5,40.7,12,14,13,3,3,2
+MatchedCells_Strictly_Independent,1,483.1,483.1,-483.1,377.9,-377.9,1,1,0,1,1,1

@@ -1,0 +1,13 @@
+code,label,sld_color_hex,sld_opacity,is_nodata
+1,NONE,#edffc9,1,false
+2,Slightly Saline,#ffe5d9,1,false
+3,Moderately Saline,#fdccb8,1,false
+4,Strongly Saline,#fcaf93,1,false
+5,Very Strongly Saline,#fc8f6f,1,false
+6,Extremely Saline,#fc7050,1,false
+7,Saline-Sodic,#b08ce9,1,false
+8,Slightly Sodic,#529dcc,1,false
+9,Moderately Sodic,#1c6cb1,1,false
+10,Strongly Sodic,#08519c,1,false
+11,Very Strongly Sodic,#08306b,1,false
+15,No Data,#EEBE2F,0,true

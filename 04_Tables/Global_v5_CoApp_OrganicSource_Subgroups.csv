@@ -1,0 +1,13 @@
+﻿group,stratum,k_studies,n_pairs,mu_ln,se_inf_ln,df_cr2,reml3_pct,ci_lo_pct,ci_hi_pct,p_val,md_k,md_t_ha,md_se_t_ha,eb_mu_ln,eb_pct,eb_md_t_ha
+Pool_All,All_CoApp_3Cereals,13,77,0.54453,0.0887,10.72,72.38,41.72,109.67,8.2e-05,13,1.374,0.182,0.54453,72.38,1.374
+Feedstock_Group,Livestock_Manure_Only,8,59,0.55212,0.13454,6.19,73.69,25.27,140.84,0.005933,8,1.097,0.196,0.55212,73.69,1.097
+Feedstock_Group,Livestock_and_ManureCompost,10,63,0.53648,0.1177,7.94,71.0,30.31,124.4,0.00189,10,1.271,0.227,0.53648,71.0,1.271
+Feedstock_Group,Manure_Compost_Only,2,4,0.45869,0.31275,1.0,58.2,-97.03,8314.6,0.380969,2,1.974,0.872,0.45869,58.2,1.974
+Feedstock_Group,Plant_AgroIndustrial_Compost,2,10,0.6309,0.06477,1.0,87.93,-17.48,327.99,0.065132,2,1.81,0.134,0.6309,87.93,1.81
+Feedstock_Group,MSW_Compost,1,4,0.37677,0.02519,1.0,45.76,38.73,53.14,0.0,1,1.447,0.087,0.37677,45.76,1.447
+Crop_Livestock_Manure_Only,Wheat | Livestock_Manure_Only,7,31,0.71099,0.19418,5.78,103.6,26.03,228.91,0.011292,7,1.144,0.211,0.67248,95.91,1.124
+Crop_Livestock_Manure_Only,Rice | Livestock_Manure_Only,4,20,0.39514,0.13841,2.83,48.46,-5.84,134.08,0.069333,4,0.956,0.364,0.41709,51.75,1.052
+Crop_Livestock_Manure_Only,Maize | Livestock_Manure_Only,2,8,0.19645,0.10228,1.0,21.71,-66.82,346.38,0.305587,2,1.047,0.192,0.22545,25.29,1.066
+Crop_Livestock_and_ManureCompost,Wheat | Livestock_and_ManureCompost,7,31,0.71099,0.19418,5.78,103.6,26.03,228.91,0.011292,7,1.144,0.211,0.60039,82.28,1.197
+Crop_Livestock_and_ManureCompost,Rice | Livestock_and_ManureCompost,4,20,0.39514,0.13841,2.83,48.46,-5.84,134.08,0.069333,4,0.956,0.364,0.46127,58.61,1.17
+Crop_Livestock_and_ManureCompost,Maize | Livestock_and_ManureCompost,4,12,0.32718,0.15412,3.0,38.7,-15.07,126.52,0.123851,4,1.484,0.457,0.43634,54.7,1.32

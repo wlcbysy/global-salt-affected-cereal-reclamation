@@ -1,0 +1,25 @@
+﻿metric,description,n_valid_draws,median,p05,p95,prob_gt_1
+pure_obj_switch_pct,Matched-set pure objective material switching (%),500,21.87,6.19,48.06,
+pure_obj_exit_pct,Matched-set pure objective cap-induced exit (%),500,0.48,0.0,1.04,
+pure_obj_npv_lift_pct,Matched-set pure objective NPV gain (%),500,7.05,1.11,28.78,
+pure_obj_grain_delta_pct,Matched-set pure objective grain change (%),500,-4.19,-10.07,-0.91,
+supcap_switch_pct,Supply-capped grain->profit material switching (%),500,23.84,8.52,46.95,
+supcap_exit_pct,Supply-capped grain->profit unprofitable exit (%),500,25.0,12.88,45.48,
+shapley_water_share_pct,Shapley irrigated water-scarcity area share (%),500,91.41,87.91,93.84,
+bcr_guar500_mcf115,"Targeted guarantee BCR (<= $500/ha, 100% rationed)",500,8.18,4.39,15.57,100.0
+bcr_drain_mcf115,Targeted subsurface drainage BCR (MCF=1.15),500,2.27,1.21,4.16,98.4
+bcr_water_mcf115,Targeted water conveyance BCR (MCF=1.15),500,1.41,0.75,2.47,80.2
+bcr_joint_mcf115,Targeted joint hydrology BCR (MCF=1.15),500,1.42,0.75,2.47,80.8
+bcr_joint_leak20_mcf115,Joint hydrology BCR under 20% cost overrun/leakage,500,1.18,0.63,2.06,67.2
+bcr_sub20_mcf115,Blanket Year-0 20% subsidy BCR (vs r_loan=15%),500,0.06,0.01,0.19,0.0
+prob_ca_pathways_rank1,Calcium pathway (Gypsum+Manure or Gypsum) ranks #1 (%),500,91.6,,,
+prob_ca_pathways_gt50pct_area,Gypsum+Manure + Gypsum exceed 50% of viable area (%),500,95.6,,,
+prob_gm_rank1,Gypsum+Manure ranks #1 individually (%),500,51.4,,,
+prob_gypsum_rank1,Solo Gypsum ranks #1 individually (%),500,40.2,,,
+prob_guar_gt_drain,Targeted guarantee BCR > Targeted drainage BCR (%),500,99.6,,,
+prob_drain_gt_water,Targeted drainage BCR > Targeted conveyance BCR (%),500,99.8,,,
+prob_drain_gt_joint,Targeted drainage BCR > Joint hydrology BCR (%),500,100.0,,,
+prob_water_gt_joint,Targeted conveyance BCR > Joint hydrology BCR (%),500,39.6,,,
+prob_joint_gt_sub20,Joint hydrology BCR > Blanket 20% subsidy BCR (%),500,100.0,,,
+prob_full_policy_rank_preserved,"Full hierarchy Guar > Drain > {Joint,Water} > Sub (%)",500,99.4,,,
+prob_joint_leak20_lt_1,Joint hydrology BCR < 1.0 under 20% cost leakage (%),500,32.4,,,

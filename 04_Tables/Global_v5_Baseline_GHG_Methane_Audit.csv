@@ -1,0 +1,9 @@
+﻿rice_regime,gypsum_source,E0_total_area_Mha,E0_rice_area_Mha,E0_rice_gypsum_manure_Mha,E0_rice_straw_solo_Mha,durable_cdr_Mt,soc_accrual_Mt,gypsum_lca_Mt,paddy_ch4_mitig_Mt,n2o_upstream_Mt,net_ghg_balance_6yr_MtCO2e,net_ghg_perm_6yr_MtCO2e,standalone_awd_water_ch4_save_Mt,standalone_awd_basal_n2o_Mt,standalone_awd_water_net_Mt
+CF_short,FGD_gypsum,2.393,0.664,0.167,0.001,0.0,4.2,-0.56,1.4,-0.83,4.21,1.06,0.0,0.0,0.0
+CF_short,Mined_gypsum,2.393,0.664,0.167,0.001,0.0,4.2,-2.38,1.4,-0.83,2.38,-0.76,0.0,0.0,0.0
+CF_long,FGD_gypsum,2.393,0.664,0.167,0.001,0.0,4.2,-0.56,1.42,-0.83,4.23,1.09,0.0,0.0,0.0
+CF_long,Mined_gypsum,2.393,0.664,0.167,0.001,0.0,4.2,-2.38,1.42,-0.83,2.41,-0.74,0.0,0.0,0.0
+AWD_long,FGD_gypsum,2.393,0.664,0.167,0.001,0.0,4.2,-0.56,0.78,-0.84,3.58,0.43,9.77,-0.76,9.01
+AWD_long,Mined_gypsum,2.393,0.664,0.167,0.001,0.0,4.2,-2.38,0.78,-0.84,1.75,-1.4,9.77,-0.76,9.01
+AWD_long_costed,FGD_gypsum,2.384,0.641,0.166,0.0,0.0,4.21,-0.55,0.77,-0.85,3.58,0.42,9.5,-0.74,8.77
+AWD_long_salt_penalty,FGD_gypsum,2.327,0.444,0.143,0.0,0.0,4.33,-0.52,0.51,-0.87,3.45,0.2,6.23,-0.48,5.75

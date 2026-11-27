@@ -1,0 +1,9 @@
+﻿stage,item,n_records,notes
+1_Identification,Unique bibliographic records identified and screened,5690,"Web of Science, Scopus, OpenAlex, Crossref, and regional repositories"
+2_Screening,Full-text articles sought and assessed for eligibility,1201,Title/abstract screening for salt-affected soil reclamation field trials
+3_Eligibility,Field studies with harvest yield records,457,"Excludes reviews, pot/greenhouse-only studies, and non-yield endpoints"
+3_Eligibility,Field studies with valid treatment-control yield contrasts,251,Excludes trials lacking an unamended control plot
+4_Included_CleanField,Clean salt-affected field studies (deduped; pot/normal-soil/saline-water/audit purged),214,"2196 pairs (251 valid-control studies + 24 audited supplemental - 61 QC-purged studies = 214; purged 246 exact/pooled dup, 88 pot/normal, 189 saline-water, and 265 audit-excluded pairs)"
+4_Included_CoreAmend,Verified arm-level core soil-amendment studies (zero PDF fallback),103,716 mutually exclusive pairs across 5 solo pathways + Gypsum+Manure/Compost + Gypsum+Straw + Organic_Combo
+4_Included_3Cereals,"Three staple cereals (wheat, rice, maize) verified core-amendment cohort",75,573 pairs feeding the global spatial economic model
+4_Included_StrictSD,Strict observed SD + n>=2 variance-weighted sub-cohort (clean field / core),37,Core amendments with observed SD: 20 studies

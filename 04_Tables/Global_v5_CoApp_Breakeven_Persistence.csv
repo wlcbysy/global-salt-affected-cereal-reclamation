@@ -1,0 +1,17 @@
+﻿regime_id,description,horizon_yr,gm_yr6_weight,manure_n_applications,unit_gm_beats_gypsum_area_pct,unit_median_npv_diff_gm_minus_gyp_usd_ha,lp_rank1_pathway,lp_gypsum_Mha,lp_gypsum_manure_Mha,lp_farmer_npv_BUSD,lp_grain_6yr_Mt
+Horizon_3yr_ObservedOnly,"3-yr observed window (w=[1.00,0.96,0.92], 2 manure apps)",3,0.92,2,47.5,-11.5,gypsum_manure,0.7007,1.0347,1.101,8.9877
+Horizon_3yr_EqualDecay,"3-yr observed window (equal G+M=Gyp decay [1.00,0.95,0.90], 2 manure apps)",3,0.9,2,44.8,-23.5,gypsum_manure,0.7378,0.9884,1.0861,8.9003
+Horizon_3yr_SingleManureApp,3-yr window with SINGLE Yr-0 manure app (no Yr-2 reapplication cost),3,0.9,1,85.7,229.9,gypsum_manure,0.2998,1.6675,1.4765,9.6178
+Yr6_w_60,6-yr linear decay to Yr-6 retention 0.60 (vs solo Gyp 0.75),6,0.6,3,32.8,-216.9,gypsum,1.2704,0.7026,2.5281,16.9268
+Yr6_w_70,6-yr linear decay to Yr-6 retention 0.70 (vs solo Gyp 0.75),6,0.7,3,37.3,-138.2,gypsum,1.0809,0.9447,2.6351,17.6633
+Yr6_w_75,6-yr linear decay to Yr-6 retention 0.75 (vs solo Gyp 0.75),6,0.75,3,38.8,-76.0,gypsum,1.0571,1.045,2.7006,18.0221
+Yr6_w_80,6-yr linear decay to Yr-6 retention 0.80 (vs solo Gyp 0.75),6,0.8,3,44.7,-29.3,gypsum_manure,0.9265,1.1828,2.7729,18.4386
+Yr6_w_83,6-yr linear decay to Yr-6 retention 0.83 (vs solo Gyp 0.75),6,0.83,3,50.3,3.8,gypsum_manure,0.8742,1.2371,2.8225,18.6926
+Yr6_w_86,6-yr linear decay to Yr-6 retention 0.86 (vs solo Gyp 0.75),6,0.86,3,51.8,12.1,gypsum_manure,0.8649,1.2463,2.8373,18.7592
+Yr6_w_90,6-yr linear decay to Yr-6 retention 0.90 (vs solo Gyp 0.75),6,0.9,3,60.8,78.7,gypsum_manure,0.6697,1.4452,2.9529,19.5713
+ExtraAdv_0yr_postYr3,G+M matches Gyp Yr1-3 then holds +0 yr residual advantage in Yr4-3,6,0.75,3,38.8,-76.0,gypsum,1.0571,1.045,2.7006,18.0221
+ExtraAdv_1yr_postYr3,G+M matches Gyp Yr1-3 then holds +1 yr residual advantage in Yr4-4,6,0.75,3,39.2,-65.2,gypsum_manure,1.0395,1.0644,2.7248,18.1561
+ExtraAdv_2yr_postYr3,G+M matches Gyp Yr1-3 then holds +2 yr residual advantage in Yr4-5,6,0.75,3,43.8,-35.7,gypsum_manure,0.9451,1.1627,2.7624,18.3717
+ExtraAdv_3yr_postYr3,G+M matches Gyp Yr1-3 then holds +3 yr residual advantage in Yr4-6,6,0.86,3,50.3,1.5,gypsum_manure,0.8752,1.2361,2.8186,18.6903
+SingleManureApp_6yr_BasePers,6-yr horizon with SINGLE Yr-0 FYM (no Yr2/Yr4 cost) & base persistence,6,0.86,1,94.4,526.7,gypsum_manure,0.2389,2.0198,3.7927,20.6179
+SingleManureApp_6yr_EqualPers,6-yr horizon with SINGLE Yr-0 FYM (no Yr2/Yr4 cost) & equal persistence,6,0.75,1,92.2,441.3,gypsum_manure,0.273,1.9809,3.5694,19.7167

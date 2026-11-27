@@ -1,0 +1,43 @@
+﻿sha,country,crop,dominant_material,treatment_group,control_group,period,yield_lnRR,yield_pct_change,ec_T,ec_C,ec_pct_change,ec_match_mode,esp_pct_change,ph_diff,ec_extract_basis,v5_pathway,ec_C_equiv_dSm,ec_T_equiv_dSm
+supp_f4328e2bdf31f462f2f56e8daba634a52ca34190,China,Maize,Straw/Mulch,maize crop residue,CK,2021,0.18816,20.702,0.12,0.39,-69.23,exact_arm_supplemental,,,EC_1_5,Straw/Mulch,2.925,0.9
+supp_f4328e2bdf31f462f2f56e8daba634a52ca34190,China,Maize,Manure,cow dung/manure,CK,2021,0.27366,31.477,0.17,0.39,-56.41,exact_arm_supplemental,,,EC_1_5,Manure,2.925,1.275
+supp_0fadda8264ae3c5da62cbb9cce6b1517756fa26b,Pakistan,Wheat,Gypsum/Ca,Gypsum,T1,2005-2006,0.18694,20.555,2.4,2.45,-2.04,exact_arm_supplemental,,,EC_1_5,Gypsum/Ca,18.375,18.0
+supp_0fadda8264ae3c5da62cbb9cce6b1517756fa26b,Pakistan,Wheat,Manure,Farmyard manure,T1,2005-2006,0.61821,85.56,1.08,2.45,-55.92,exact_arm_supplemental,,,EC_1_5,Manure,18.375,8.1
+supp_0fadda8264ae3c5da62cbb9cce6b1517756fa26b,Pakistan,Wheat,Gypsum+Manure/Compost,Gypsum + Farmyard manure,T1,2005-2006,0.71324,104.06,1.57,2.45,-35.92,exact_arm_supplemental,,,EC_1_5,Gypsum+Manure/Compost,18.375,11.775
+supp_97bec730f22aa5dbb54fafa5a8252af4444b7d9c,India,Rice,Gypsum/Ca,gypsum,T7,1998-99,0.15067,16.261,0.56,0.22,154.55,exact_arm_supplemental,,,EC_1_2,Gypsum/Ca,0.484,1.232
+supp_97bec730f22aa5dbb54fafa5a8252af4444b7d9c,India,Rice,Gypsum+Manure/Compost,gypsum + farmyard manure,T7,1998-99,0.25764,29.387,0.36,0.22,63.64,exact_arm_supplemental,,,EC_1_2,Gypsum+Manure/Compost,0.484,0.792
+supp_a7fadf9b711836045f2c9362f1297ab0d7323da4,Egypt,Wheat,Biochar,biochar (rice husk + corn stalk),T1,2018/2019,0.12665,13.502,3.2,3.57,-10.36,exact_arm_supplemental,,,EC_1_5,Biochar,26.775,24.0
+supp_a7fadf9b711836045f2c9362f1297ab0d7323da4,Egypt,Wheat,Biochar,biochar (rice husk + corn stalk),T5,2018/2019,0.13921,14.937,3.2,3.57,-10.36,exact_arm_supplemental,,,EC_1_5,Biochar,26.775,24.0
+supp_a7fadf9b711836045f2c9362f1297ab0d7323da4,Egypt,Wheat,Biochar,biochar (rice husk + corn stalk),T9,2018/2019,0.23445,26.421,3.2,3.57,-10.36,exact_arm_supplemental,,,EC_1_5,Biochar,26.775,24.0
+supp_a7fadf9b711836045f2c9362f1297ab0d7323da4,Egypt,Wheat,Biochar,biochar (rice husk + corn stalk),T1,2019/2020,0.12505,13.32,3.2,3.57,-10.36,exact_arm_supplemental,,,EC_1_5,Biochar,26.775,24.0
+supp_adbce7ab779cd6a04d7145f4a646c4b6ae843ad4,Egypt,Wheat,Biochar,sugarcane bagasse biochar,SCB0,2022-2023,0.19989,22.126,3.645,4.42,-17.53,exact_arm_supplemental,,,ECe,Biochar,4.42,3.645
+supp_adbce7ab779cd6a04d7145f4a646c4b6ae843ad4,Egypt,Wheat,Biochar,sugarcane bagasse biochar,SCB0,2022-2023,0.35236,42.241,3.645,4.42,-17.53,exact_arm_supplemental,,,ECe,Biochar,4.42,3.645
+supp_741859aa01bd852f76ea498d5895ed85234c7d4d,Egypt,Wheat,Gypsum/Ca,CaSO4.2H2O (gypsum),T1,2-season mean,0.0774,8.048,4.1,4.8,-14.58,exact_arm_supplemental,,,ECe,Gypsum/Ca,4.8,4.1
+supp_741859aa01bd852f76ea498d5895ed85234c7d4d,Egypt,Wheat,Gypsum/Ca,CaSO4.2H2O (gypsum),T3,2-season mean,0.18785,20.665,1.1,1.1,0.0,exact_arm_supplemental,,,ECe,Gypsum/Ca,1.1,1.1
+supp_9991ddb036879611e314acc551ac129f0eb4c25b,Egypt,Wheat,Compost/OrgFert,compost,C,2023/24 and 2024/25,0.16485,17.922,5.95,6.12,-2.78,exact_arm_supplemental,,,ECe,Compost/OrgFert,6.12,5.95
+supp_9991ddb036879611e314acc551ac129f0eb4c25b,Egypt,Wheat,Biochar,citrus wood biochar,C,2023/24 and 2024/25,0.28703,33.247,5.81,6.12,-5.07,exact_arm_supplemental,,,ECe,Biochar,6.12,5.81
+supp_9991ddb036879611e314acc551ac129f0eb4c25b,Egypt,Wheat,Compost/OrgFert,compost,C,2023/24 and 2024/25,0.12351,13.147,5.95,6.12,-2.78,exact_arm_supplemental,,,ECe,Compost/OrgFert,6.12,5.95
+supp_9991ddb036879611e314acc551ac129f0eb4c25b,Egypt,Wheat,Biochar,citrus wood biochar,C,2023/24 and 2024/25,0.267,30.603,5.81,6.12,-5.07,exact_arm_supplemental,,,ECe,Biochar,6.12,5.81
+supp_9991ddb036879611e314acc551ac129f0eb4c25b,Egypt,Wheat,Compost/OrgFert,compost,C,2023/24 and 2024/25,0.14833,15.989,5.95,6.12,-2.78,exact_arm_supplemental,,,ECe,Compost/OrgFert,6.12,5.95
+supp_9991ddb036879611e314acc551ac129f0eb4c25b,Egypt,Wheat,Biochar,citrus wood biochar,C,2023/24 and 2024/25,0.30181,35.23,5.81,6.12,-5.07,exact_arm_supplemental,,,ECe,Biochar,6.12,5.81
+supp_9991ddb036879611e314acc551ac129f0eb4c25b,Egypt,Wheat,Compost/OrgFert,compost,C,2023/24 and 2024/25,0.2385,26.935,5.95,6.12,-2.78,exact_arm_supplemental,,,ECe,Compost/OrgFert,6.12,5.95
+supp_9991ddb036879611e314acc551ac129f0eb4c25b,Egypt,Wheat,Biochar,citrus wood biochar,C,2023/24 and 2024/25,0.29539,34.365,5.81,6.12,-5.07,exact_arm_supplemental,,,ECe,Biochar,6.12,5.81
+supp_b0466a593924403ce0ca0e1785522036264324bd,India,Wheat,Manure,FYM,F0,pooled 2014-2018,0.13526,14.483,1.105,1.245,-11.24,exact_arm_supplemental,,,EC_1_2,Manure,2.739,2.431
+supp_b0466a593924403ce0ca0e1785522036264324bd,India,Wheat,Manure,FYM,F0,pooled 2014-2018,0.13643,14.617,1.105,1.245,-11.24,exact_arm_supplemental,,,EC_1_2,Manure,2.739,2.431
+supp_e2f7f3b72fb3d1ec120cf7659df64bfa59700871,Thailand,Rice,Straw/Mulch,rice straw,OSP_C,2005,-0.07902,-7.598,0.22,0.35,-37.14,exact_arm_supplemental,,,ECe,Straw/Mulch,0.35,0.22
+supp_e2f7f3b72fb3d1ec120cf7659df64bfa59700871,Thailand,Rice,Manure,cow manure,OSP_C,2005,0.1031,10.86,0.37,0.35,5.71,exact_arm_supplemental,,,ECe,Manure,0.35,0.37
+supp_e2f7f3b72fb3d1ec120cf7659df64bfa59700871,Thailand,Rice,Straw/Mulch,rice straw,SP_C,2005,-0.21478,-19.328,0.45,0.18,150.0,exact_arm_supplemental,,,ECe,Straw/Mulch,0.18,0.45
+supp_e2f7f3b72fb3d1ec120cf7659df64bfa59700871,Thailand,Rice,Manure,cow manure,SP_C,2005,0.00336,0.336,0.23,0.18,27.78,exact_arm_supplemental,,,ECe,Manure,0.18,0.23
+supp_2b57aec638bd1fbe231f2535a9aaf5f9ec678cdc,India,Rice,Compost/OrgFert,NPK + Vermicompost,T1,2014-2017,0.21662,24.188,0.565,0.83,-31.93,exact_arm_supplemental,,,EC_1_2,Compost/OrgFert,1.826,1.243
+supp_2b57aec638bd1fbe231f2535a9aaf5f9ec678cdc,India,Rice,Compost/OrgFert,NPK + Municipal solid waste compost,T1,2014-2017,0.10608,11.191,0.565,0.83,-31.93,exact_arm_supplemental,,,EC_1_2,Compost/OrgFert,1.826,1.243
+supp_2b57aec638bd1fbe231f2535a9aaf5f9ec678cdc,India,Wheat,Compost/OrgFert,NPK + Vermicompost,T1,2014-2017,0.00485,0.487,0.565,0.83,-31.93,exact_arm_supplemental,,,EC_1_2,Compost/OrgFert,1.826,1.243
+supp_2b57aec638bd1fbe231f2535a9aaf5f9ec678cdc,India,Wheat,Compost/OrgFert,NPK + Municipal solid waste compost,T1,2014-2017,0.06591,6.813,0.565,0.83,-31.93,exact_arm_supplemental,,,EC_1_2,Compost/OrgFert,1.826,1.243
+supp_a9c30697e933c83b36682d27ece88e5349f574d1,Mexico,Wheat,Straw/Mulch,wheat straw,SI0,2016-17 & 2017-18,-0.14125,-13.173,3.69,7.12,-48.17,exact_arm_supplemental,,,ECe,Straw/Mulch,7.12,3.69
+supp_d57d4dd8edd521297e0085ab7fb94b6d18418042,India,Rice,Manure,farmyard manure,SW,2000-2006 pooled,0.31879,37.546,1.71,1.89,-9.52,exact_arm_supplemental,,,EC_1_2,Manure,4.158,3.762
+supp_d57d4dd8edd521297e0085ab7fb94b6d18418042,India,Rice,Straw/Mulch,wheat straw,SW,2000-2006 pooled,0.15729,17.033,1.72,1.89,-8.99,exact_arm_supplemental,,,EC_1_2,Straw/Mulch,4.158,3.784
+supp_d57d4dd8edd521297e0085ab7fb94b6d18418042,India,Rice,Gypsum/Ca,gypsum,SW,2000-2006 pooled,0.16041,17.399,2.85,1.89,50.79,exact_arm_supplemental,,,EC_1_2,Gypsum/Ca,4.158,6.27
+supp_d57d4dd8edd521297e0085ab7fb94b6d18418042,India,Wheat,Manure,farmyard manure,SW,2000-2006 pooled,0.23195,26.105,1.71,1.89,-9.52,exact_arm_supplemental,,,EC_1_2,Manure,4.158,3.762
+supp_d57d4dd8edd521297e0085ab7fb94b6d18418042,India,Wheat,Straw/Mulch,wheat straw,SW,2000-2006 pooled,0.18057,19.789,1.72,1.89,-8.99,exact_arm_supplemental,,,EC_1_2,Straw/Mulch,4.158,3.784
+supp_d57d4dd8edd521297e0085ab7fb94b6d18418042,India,Wheat,Gypsum/Ca,gypsum,SW,2000-2006 pooled,0.17351,18.947,2.85,1.89,50.79,exact_arm_supplemental,,,EC_1_2,Gypsum/Ca,4.158,6.27
+supp_7f3dc83702ebf74747f6c60cde1612c76dbe1e47,Egypt,Maize,Compost/OrgFert,compost,T1,Maize 2023,0.18718,20.584,6.74,8.19,-17.7,exact_arm_supplemental,,,EC_1_2,Compost/OrgFert,18.018,14.828
+supp_7f3dc83702ebf74747f6c60cde1612c76dbe1e47,Egypt,Wheat,Compost/OrgFert,compost,T1,Wheat 2023/2024,0.09701,10.187,6.74,8.19,-17.7,exact_arm_supplemental,,,EC_1_2,Compost/OrgFert,18.018,14.828

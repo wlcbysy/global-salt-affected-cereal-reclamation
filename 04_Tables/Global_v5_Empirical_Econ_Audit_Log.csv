@@ -1,0 +1,28 @@
+﻿doi,country,disposition,verified_category,audit_rationale
+10.47587/sa.2021.2405,Egypt,INCLUDE,gypsum; manure,Verified gypsum (9.52 vs 0 t/ha) and FYM (35.7 vs 0 m3/ha) wheat net returns; tillage arms excluded.
+10.1007/s10333-006-0043-9,Pakistan,INCLUDE,gypsum; manure,Verified T5 soil-applied gypsum and T4 FYM 15 t/ha vs T0; excluded T1-T3 SAG water & T6 H2SO4.
+10.3390/agronomy13041128,India,INCLUDE,gypsum,Verified N1 gypsum 7.5 t/ha vs N0 on rice-wheat; excluded RSC water levels & fodder sorghum crop-rotation rows.
+10.1038/s41598-023-37823-5,India,INCLUDE,gypsum; compost; gypsum_manure,Verified T2/T3/T4/T5/T6 vs T1; fixed cumulative 2-yr net returns by dividing Year 1+2 by 2.
+10.3390/app13031436,Pakistan,INCLUDE,gypsum; gypsum_manure,"Verified G100, FYM+G50, PM+G50 vs Control across 3 wheat & maize crops; corrected country from India to Pakistan."
+10.1002/ird.377,Pakistan,INCLUDE,gypsum; manure; gypsum_manure,"Deduplicated 2x duplicate entries, paired strictly within 4 field sites, and divided 3-yr cumulative net income by 3 yr."
+10.3389/fpls.2025.1503943,China,INCLUDE_SPLIT,straw; biochar_coproduct,Fixed BJ -> corn straw 10 t/ha (grain-only); flagged B15/B30 biochar as pyrolysis co-product boundary (credits wood vinegar/tar/gas).
+10.15376/biores.20.3.5553-5560,China,INCLUDE_NEW,biochar; biochar_carbon_credit,Rescued county-scale Shanxi wheat straw biochar budget (-$108 to -$9/ha/yr yield-only; -$6 to +$39/ha/yr with C credits).
+Qamar_2011_PakJBot_43_2711,Pakistan,INCLUDE_STAGE1_NEW,gypsum; manure; gypsum_manure,"Strictly independent Jhang 2005-06 Rice-Wheat Table 7 budget (TW control vs FYM-20, Gypsum-100, FYM+Gyp; variable-cost incremental net benefit)."
+10.1002/ird.577,Pakistan,INCLUDE_STAGE2_NEW,gypsum (GWR); segregated SGME/G+SGME,Strictly independent Ghafoor et al. (2011) 3-yr tile-drained FDPA Rice-Wheat Table VII budget (2 sites; GWR gypsum deflated by US GDP 2001-04->2020; Sesbania SGME segregated from livestock manure).
+WorldBank_UPSLRP3_P112033,India,PROGRAM_SCALE_BENCHMARK,integrated_gypsum_irrigation_drainage,"World Bank UP Sodic Lands Reclamation III ICR (P112033, ICR00004665): 142,677 ha sodic + 68,649 ha GW + 3,235 km drains; Comp A US$183.60M, ICRR ERR 19.7%; segregated from farm-trial deltas."
+ICAR_CSSRI_AR_2023_Table11,India,INCLUDE_STAGE1_BC_ONLY,gypsum; gypsum_fgdg,Strictly independent participatory FGDG/gypsum Year 1-3 B:C threshold benchmark (0.73->1.12->1.70 in Rice-Wheat; ~2.7 yr payback).
+Murtaza_2011_PakJAS_48_269,Pakistan,INCLUDE_SEGREGATED,vertical_drainage_auger_gypsum25,Strictly independent 3-site Toba Tek Singh wheat budget; segregated because all 4 arms received basal 25% SGR (compares auger vertical drainage).
+10.56093/ijas.v90i1.98683,India,EXCLUDE,drainage_structure,"Substring bug in v4: 'char' matched 'With reCHARge structure' (groundwater recharge well, NOT biochar)."
+10.11686/cyxb2025121,China,EXCLUDE,integrated_package,"Six-aspect integrated management package (water+tillage+mulch+biochar+fertilizer), not solo biochar."
+10.3390/su142315646,China,EXCLUDE,salinity_gradient,Industrial hemp salinity gradient (S1-S3 vs non-saline C); no straw amendment.
+10.33545/2618060x.2024.v7.i9se.1490,India,EXCLUDE,cultivar_trial,Salt-tolerant wheat variety KRL 210 vs Lok 1; no straw amendment.
+10.59797/ija.v60i1.4418,India,EXCLUDE,micronutrient_foliar,ZnSO4 foliar spray & seed soaking trial; no straw amendment.
+10.20546/ijcmas.2020.902.075,India,EXCLUDE,mineral_N_cultivar,Barley N-rate + variety trial; no straw amendment.
+10.22271/chemi.2020.v8.i1j.8346,India,EXCLUDE,mineral_N_sources,"Mineral N sources (urea, ammonium sulfate, calcium nitrate); v4 matched green manure via pdf fallback."
+10.1002/agj2.20584,China,EXCLUDE,mineral_N_sources,Ammonium sulfate vs urea N-rate optimization; no manure amendment.
+10.3844/ojbsci.2022.58.67,Central Asia,EXCLUDE,microbial_bioprep,Commercial microbial biopreparation vs existing technology; not solid compost.
+10.63040/25827510.2022.04.001,India,EXCLUDE,land_type_comparison,Compared salt-affected land vs normal land + fish-pond modification; not a gypsum amendment trial.
+10.1016/j.scitotenv.2022.155843,India,EXCLUDE,integrated_package,KRL 210 N-rate / GMPs agronomic package; not solo gypsum.
+10.33545/26180723.2024.v7.i6sa.693,India,EXCLUDE,cultivar_trial,Salt-tolerant rice variety GNV-1109 vs BPT-5204; no soil amendment.
+10.51886/1999-740x_2025_2_35,Central Asia,EXCLUDE,mineral_NPK,Mineral NPK cotton forecast; no soil amendment.
+10.1007/978-94-007-5684-7,Central Asia,EXCLUDE,ambiguous_book_chapter,Edited book chapter mixing tomato drip/ascorbic acid/unmatched T6 vs T9 without verifiable solo amendment control.
